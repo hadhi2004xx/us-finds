@@ -3,76 +3,186 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Curated US Finds — Holiday Picks &amp; Everyday Upgrades</title>
+    <title>@hvdlxrd Finds: Holiday Gifts and Daily Upgrades</title>
     <meta
       name="description"
-      content="Curated Amazon US best sellers and trending holiday gifts, filtered for high ratings and verified reviews."
+      content="150 verified 4.4+ star Amazon US best sellers and new releases, curated for things people actually keep."
     />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F4D3A'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' fill='%23F7F5F0' font-family='Georgia,serif'%3EU%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232D221B'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' fill='%23F7F2E7' font-family='Georgia,serif'%3EH%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap"
+      rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <div class="eyebrow">CURATED BY @HVDLXRD &middot; VERIFIED 4.4+ STARS</div>
-        <h1>Holiday Gift Finds &amp; Daily Upgrades</h1>
-        <p class="subtitle">
-          High-rated US Amazon best sellers and new releases worth checking out. Live prices &amp; stock update directly on Amazon.
-        </p>
-        <p class="disclosure-banner">
-          Disclosure: As an Amazon Associate I earn from qualifying purchases.
-        </p>
+    <header class="masthead">
+      <div class="container masthead-inner">
+        <a class="wordmark" href="#top">@hvdlxrd finds</a>
+        <nav class="mast-nav" aria-label="Primary navigation">
+          <button id="nav-saved-btn" class="nav-saved-btn" type="button">
+            Saved (<span id="saved-count-nav" class="num">0</span>)
+          </button>
+          <a class="nav-jump" href="#catalog">Jump to index</a>
+        </nav>
       </div>
     </header>
 
-    <main class="container">
-      <section class="controls" aria-label="Filter and search products">
-        <div class="toolbar">
-          <div class="search-wrap">
-            <label class="sr-only" for="search-input">Search curated products</label>
-            <input
-              id="search-input"
-              type="search"
-              placeholder="Search Kindle, Stanley, AirTag, kitchen, cozy..."
-              autocomplete="off"
-            />
+    <main id="top">
+      <section class="hero" aria-label="Featured gift guide">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Holiday gifts and daily upgrades</h1>
+            <p class="lead">
+              150 highly rated Amazon US picks curated for things people actually keep.
+            </p>
+            <div class="hero-actions">
+              <a id="hero-holiday-cta" class="btn" href="#catalog">Browse holiday picks</a>
+              <a id="hero-all-cta" class="btn btn--secondary" href="#catalog">See all 150 finds</a>
+            </div>
+            <p class="disclosure-note">
+              As an Amazon Associate I earn from qualifying purchases.
+            </p>
           </div>
-          <div class="sort-wrap">
-            <label class="sr-only" for="sort-select">Sort products</label>
-            <select id="sort-select" aria-label="Sort products">
-              <option value="featured">Sort: Featured</option>
-              <option value="rating">Sort: Highest Rated</option>
-              <option value="reviews">Sort: Most Reviewed</option>
-              <option value="rank">Sort: Best Seller Rank</option>
-            </select>
-          </div>
-        </div>
 
-        <div id="filter-pills" class="pill-strip" role="tablist" aria-label="Product filters"></div>
-        <div class="status-row">
-          <span id="result-count">Loading curated finds...</span>
-          <button id="clear-filters" class="reset-link" type="button" hidden>Reset filters</button>
+          <aside class="well spotlight-well" aria-label="Featured pick spotlight">
+            <div class="spotlight-head">
+              <span class="small-label">Featured pick</span>
+              <div class="spotlight-nav">
+                <button id="spot-prev" class="spot-step" type="button" aria-label="Previous featured pick">Prev</button>
+                <span id="spot-counter" class="small-label num">1 / 5</span>
+                <button id="spot-next" class="spot-step" type="button" aria-label="Next featured pick">Next</button>
+              </div>
+            </div>
+            <div class="spotlight-media">
+              <img
+                id="spot-img"
+                src="https://images-na.ssl-images-amazon.com/images/I/61YX4bH7zaL._AC_UL900_SR900,600_.jpg"
+                alt="Apple Watch Series 12 GPS 42mm Smartwatch"
+              />
+            </div>
+            <h2 id="spot-title" class="spotlight-title">
+              Apple Watch Series 12 GPS 42mm Smartwatch | Light Gold Aluminum Case, Sand Sport Band
+            </h2>
+            <div class="spotlight-meta">
+              <span id="spot-cat" class="small-label">Electronics</span>
+              <span id="spot-rank" class="small-label num">Best seller #8</span>
+            </div>
+            <p id="spot-rating" class="spotlight-rating num">4.7 out of 5 stars (579 reviews)</p>
+            <div class="spotlight-actions">
+              <a
+                id="spot-cta"
+                class="btn"
+                href="https://www.amazon.com/dp/B0HJ9ZXCSD?tag=hvd20xx-20"
+                target="_blank"
+                rel="noopener noreferrer sponsored"
+              >Check on Amazon</a>
+              <button id="spot-save" class="btn-save" type="button" data-asin="B0HJ9ZXCSD">Save</button>
+            </div>
+          </aside>
         </div>
       </section>
 
-      <section aria-label="Product grid">
-        <div id="product-grid" class="product-grid"></div>
-        <div id="empty-state" class="empty-state" hidden>
-          <p>No matching finds for that filter.</p>
-          <button id="empty-reset" class="btn-secondary" type="button">Show all picks</button>
+      <section class="band--ink lanes-band" aria-label="Quick collections">
+        <div class="container">
+          <div class="lanes-header">
+            <h2 class="lanes-title">Three ways into the list</h2>
+            <p class="lanes-sub">Jump directly to seasonal gifts, splurge tech, or everyday problem-solvers.</p>
+          </div>
+          <div class="lanes-grid">
+            <div class="lane-item">
+              <span class="lane-num num">30</span>
+              <h3 class="lane-name">Holiday picks</h3>
+              <p class="lane-desc">Most gifted Apple, Stanley, Kindle, and cozy winter favorites.</p>
+              <button class="lane-trigger" type="button" data-lane="holiday">Filter holiday picks</button>
+            </div>
+            <div class="lane-item">
+              <span class="lane-num num">14</span>
+              <h3 class="lane-name">Splurge gifts</h3>
+              <p class="lane-desc">High-rated electronics, headphones, and kitchen upgrades worth keeping.</p>
+              <button class="lane-trigger" type="button" data-lane="high_ticket">Filter splurge gifts</button>
+            </div>
+            <div class="lane-item">
+              <span class="lane-num num">113</span>
+              <h3 class="lane-name">Everyday favorites</h3>
+              <p class="lane-desc">Practical organizers, travel gear, and daily fixes under everyday budgets.</p>
+              <button class="lane-trigger" type="button" data-lane="impulse">Filter everyday finds</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog-section" aria-label="Curated product index">
+        <div class="container">
+          <div class="catalog-opener">
+            <div class="catalog-head-row">
+              <h2>The full index</h2>
+              <div class="status-controls">
+                <span id="result-count" class="small-label num">Loading 150 curated finds</span>
+                <button id="clear-filters" class="reset-link" type="button" hidden>Reset filters</button>
+              </div>
+            </div>
+
+            <div class="toolbar">
+              <div class="search-wrap">
+                <label class="visually-hidden" for="search-input">Search curated products</label>
+                <input
+                  id="search-input"
+                  type="search"
+                  placeholder="Search Kindle, Stanley, AirTag, kitchen, travel..."
+                  autocomplete="off"
+                />
+              </div>
+              <div class="sort-wrap">
+                <label class="visually-hidden" for="sort-select">Sort products</label>
+                <select id="sort-select" aria-label="Sort products">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="rating">Sort: Highest rated</option>
+                  <option value="reviews">Sort: Most reviewed</option>
+                  <option value="rank">Sort: Best seller rank</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="filter-pills" class="pill-strip" role="tablist" aria-label="Product filters"></div>
+          </div>
+
+          <div id="product-grid" class="product-grid" aria-live="polite">
+            <noscript>
+              <p class="noscript-note">Enable JavaScript to browse and filter the 150 curated Amazon US picks.</p>
+            </noscript>
+          </div>
+
+          <div id="error-state" class="state-well" hidden>
+            <h3>Could not load the product list</h3>
+            <p>Please check your connection and try loading the catalog again.</p>
+            <button id="retry-load" class="btn" type="button">Try again</button>
+          </div>
+
+          <div id="empty-state" class="state-well" hidden>
+            <h3 id="empty-title">No finds match that filter</h3>
+            <p id="empty-desc">Try clearing the search query or switching back to all 150 verified picks.</p>
+            <button id="empty-reset" class="btn" type="button">Show all 150 finds</button>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="mast-footer">
       <div class="container footer-inner">
-        <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
-        <p class="footer-note">
-          Product availability and pricing are accurate on Amazon at the time you click through and are subject to change.
-        </p>
+        <div class="footer-brand">
+          <span class="wordmark">@hvdlxrd finds</span>
+          <p class="small-label">Updated Amazon US best sellers and new releases</p>
+        </div>
+        <div class="footer-legal">
+          <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
+          <p class="small-label">Live prices, ratings, and stock availability update directly on Amazon when you click through.</p>
+        </div>
       </div>
     </footer>
 
