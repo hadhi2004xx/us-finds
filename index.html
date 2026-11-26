@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curated US Finds — Holiday Picks &amp; Everyday Upgrades</title>
+    <meta
+      name="description"
+      content="Curated Amazon US best sellers and trending holiday gifts, filtered for high ratings and verified reviews."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F4D3A'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' fill='%23F7F5F0' font-family='Georgia,serif'%3EU%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="eyebrow">CURATED BY @HVDLXRD &middot; VERIFIED 4.4+ STARS</div>
+        <h1>Holiday Gift Finds &amp; Daily Upgrades</h1>
+        <p class="subtitle">
+          High-rated US Amazon best sellers and new releases worth checking out. Live prices &amp; stock update directly on Amazon.
+        </p>
+        <p class="disclosure-banner">
+          Disclosure: As an Amazon Associate I earn from qualifying purchases.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="controls" aria-label="Filter and search products">
+        <div class="toolbar">
+          <div class="search-wrap">
+            <label class="sr-only" for="search-input">Search curated products</label>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search Kindle, Stanley, AirTag, kitchen, cozy..."
+              autocomplete="off"
+            />
+          </div>
+          <div class="sort-wrap">
+            <label class="sr-only" for="sort-select">Sort products</label>
+            <select id="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="rating">Sort: Highest Rated</option>
+              <option value="reviews">Sort: Most Reviewed</option>
+              <option value="rank">Sort: Best Seller Rank</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="filter-pills" class="pill-strip" role="tablist" aria-label="Product filters"></div>
+        <div class="status-row">
+          <span id="result-count">Loading curated finds...</span>
+          <button id="clear-filters" class="reset-link" type="button" hidden>Reset filters</button>
+        </div>
+      </section>
+
+      <section aria-label="Product grid">
+        <div id="product-grid" class="product-grid"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p>No matching finds for that filter.</p>
+          <button id="empty-reset" class="btn-secondary" type="button">Show all picks</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
+        <p class="footer-note">
+          Product availability and pricing are accurate on Amazon at the time you click through and are subject to change.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
