@@ -337,7 +337,7 @@ function renderProducts() {
       els.emptyDesc.textContent = "Tap Save on any item to build a personal gift list you can share.";
     } else {
       els.emptyTitle.textContent = "No finds match that filter";
-      els.emptyDesc.textContent = "Try clearing the search query or switching back to all 150 verified picks.";
+      els.emptyDesc.textContent = `Try clearing the search query or switching back to all ${state.products.length} verified picks.`;
     }
     els.emptyState.hidden = false;
     return;

@@ -1,5 +1,106 @@
 [
   {
+    "asin": "B0GR1JTFP8",
+    "rank": 2,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Apple 2026 MacBook Air 13-inch Laptop with M5 chip: Built for AI, 13.6-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage Camera, Touch ID, Wi-Fi 7; Midnight",
+    "rating": 4.7,
+    "review_count": 1436,
+    "affiliate_url": "https://www.amazon.com/dp/B0GR1JTFP8?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71pkfQGcMKL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.7 stars across 1.4k+ user reviews.",
+    "featured_score": 352.5
+  },
+  {
+    "asin": "B0GR114BV7",
+    "rank": 5,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Apple 2026 MacBook Air 15-inch Laptop with M5 chip: Built for AI, 15.3-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage Camera, Touch ID, Wi-Fi 7; Midnight",
+    "rating": 4.7,
+    "review_count": 864,
+    "affiliate_url": "https://www.amazon.com/dp/B0GR114BV7?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71N5EbSaQqL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.7 stars across 864+ user reviews.",
+    "featured_score": 325.8
+  },
+  {
+    "asin": "B0HNK1L78R",
+    "rank": 13,
+    "category": "Computers & Accessories",
+    "source_list": "new_releases",
+    "title": "HP 14 Laptop, Intel Processor, 256GB Storage(128GB SSD + 128Gb Docking Hub)",
+    "rating": 4.5,
+    "review_count": 200,
+    "affiliate_url": "https://www.amazon.com/dp/B0HNK1L78R?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81S3RAL4q+L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.5 stars across 200+ user reviews.",
+    "featured_score": 243.0
+  },
+  {
+    "asin": "B0H7SLXZPB",
+    "rank": 25,
+    "category": "Phone & Mobile Gear",
+    "source_list": "new_releases",
+    "title": "Samsung Galaxy S26 FE, Unlocked Phone, Graphite, 128GB | Galaxy AI, AI Photo Editor, 50MP Camera, Photo Assist, My FanCam, Super Steady Video, 4900 mAh Battery, 8 GB Memory",
+    "rating": 4.6,
+    "review_count": 3413,
+    "affiliate_url": "https://www.amazon.com/dp/B0H7SLXZPB?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/512391BLQUL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "cozy_winter",
+      "travel_edc"
+    ],
+    "why_recommended": "Everyday mobile carry essential backed by 3.4k+ ratings at 4.6 stars.",
+    "featured_score": 206.0
+  },
+  {
+    "asin": "B0GR685V9X",
+    "rank": 4,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 512GB SSD Storage, 1080p FaceTime HD Camera, Touch ID; Blush",
+    "rating": 4.8,
+    "review_count": 1727,
+    "affiliate_url": "https://www.amazon.com/dp/B0GR685V9X?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61MxIxzYvUL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.8 stars across 1.7k+ user reviews.",
+    "featured_score": 202.0
+  },
+  {
     "asin": "B0HJ9ZXCSD",
     "rank": 8,
     "category": "Electronics",
@@ -18,6 +119,26 @@
     ],
     "why_recommended": "Strong everyday fitness and sleep tracking backed by 4.7-star feedback across 579+ reviews.",
     "featured_score": 194.5
+  },
+  {
+    "asin": "B0HKN2DYYV",
+    "rank": 20,
+    "category": "Computers & Accessories",
+    "source_list": "new_releases",
+    "title": "HP 15.6\" Laptop, Office 365, Intel 4-Core CPU, 128GB UFS+1TB Cloud Storage | HUB Docking Station, AI Copilot, WiFi 6, Longtime Battery Life, Lightweight, Windows 11 Home for Students & Office",
+    "rating": 4.5,
+    "review_count": 358,
+    "affiliate_url": "https://www.amazon.com/dp/B0HKN2DYYV?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71NSLVf8g1L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.5 stars across 358+ user reviews.",
+    "featured_score": 176.0
   },
   {
     "asin": "B0DZ75TN5F",
@@ -41,6 +162,26 @@
     "featured_score": 163.7
   },
   {
+    "asin": "B0GT3VFN84",
+    "rank": 17,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "DWARFLAB Dwarf Mini Smart Telescope - 1.85lb Portable Astronomy Telescope | App Control, Auto GOTO, AZ/EQ Modes, 90-Second Exposure, Light Pollution Filter, 360° Pivot Freedom, Built-in Processing",
+    "rating": 4.5,
+    "review_count": 403,
+    "affiliate_url": "https://www.amazon.com/dp/B0GT3VFN84?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/413Nad1aeVL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.5 stars across 403+ reviews.",
+    "featured_score": 149.7
+  },
+  {
     "asin": "B0HMWL5X6D",
     "rank": 25,
     "category": "Kitchen & Dining",
@@ -59,6 +200,26 @@
     ],
     "why_recommended": "Complete 14-piece forged kitchen block with a built-in sharpener and 2.7k+ strong reviews.",
     "featured_score": 138.0
+  },
+  {
+    "asin": "B0HD6GN86Q",
+    "rank": 11,
+    "category": "Patio, Lawn & Garden",
+    "source_list": "new_releases",
+    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP | Battery Backup, AC Outlets Power Lifting 1400W, 0-80% in 1.5H, Solar Generator for Road Trip, Outage and Daily Use",
+    "rating": 4.5,
+    "review_count": 1870,
+    "affiliate_url": "https://www.amazon.com/dp/B0HD6GN86Q?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71GLt3VSqTL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (1.9k+ reviews at 4.5 stars).",
+    "featured_score": 134.0
   },
   {
     "asin": "B0GV621HD7",
@@ -83,6 +244,26 @@
     "featured_score": 109.0
   },
   {
+    "asin": "B0FRGTYSL5",
+    "rank": 21,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "PlayStation®5 console – 1TB",
+    "rating": 4.7,
+    "review_count": 1951,
+    "affiliate_url": "https://www.amazon.com/dp/B0FRGTYSL5?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51f-7a6i5PL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.7 stars across 2.0k+ player reviews.",
+    "featured_score": 106.9
+  },
+  {
     "asin": "B0GXW9C8QC",
     "rank": 12,
     "category": "Electronics",
@@ -103,6 +284,48 @@
     ],
     "why_recommended": "All-day noise cancellation and travel comfort trusted by 502+ reviewers at 4.5 stars.",
     "featured_score": 106.6
+  },
+  {
+    "asin": "B07V3LDFCR",
+    "rank": 14,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Vortex Diamondback HD 10x42 Binoculars | HD Optics, Tripod Adaptable, Waterproof, Fogproof, Shockproof, Included GlassPak - Unlimited, Unconditional Warranty",
+    "rating": 4.8,
+    "review_count": 3557,
+    "affiliate_url": "https://www.amazon.com/dp/B07V3LDFCR?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91U8VW4nRtL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.8 stars across 3.6k+ reviews.",
+    "featured_score": 97.2
+  },
+  {
+    "asin": "B00YLTG7DA",
+    "rank": 18,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Athlon Optics Midas UHD Binoculars, ED Glass, Waterproof，8x42 | For Hunting, Birdwatching, and Adults & Kids | High-Powered, ED Glass, Eye Relief | Waterproof and Fogproof",
+    "rating": 4.8,
+    "review_count": 1761,
+    "affiliate_url": "https://www.amazon.com/dp/B00YLTG7DA?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81LYTCGXyRL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "travel_edc",
+      "outdoors_fitness",
+      "family_kids"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.8 stars across 1.8k+ reviews.",
+    "featured_score": 93.2
   },
   {
     "asin": "B0HJ9ZNRKT",
@@ -145,6 +368,26 @@
     "featured_score": 88.7
   },
   {
+    "asin": "B0FRGMYJMG",
+    "rank": 27,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "PlayStation®5 Digital Edition – 825GB",
+    "rating": 4.6,
+    "review_count": 1279,
+    "affiliate_url": "https://www.amazon.com/dp/B0FRGMYJMG?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51f-7a6i5PL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.6 stars across 1.3k+ player reviews.",
+    "featured_score": 88.3
+  },
+  {
     "asin": "B0FQFB8FMG",
     "rank": 2,
     "category": "Electronics",
@@ -165,6 +408,26 @@
     ],
     "why_recommended": "Pocket-sized active noise cancellation with smooth Apple pairing and 18k+ verified buyer ratings.",
     "featured_score": 85.1
+  },
+  {
+    "asin": "B0HNF4LWW3",
+    "rank": 3,
+    "category": "Office & Desk",
+    "source_list": "new_releases",
+    "title": "15.6\" Digital Calendar Wall Touch Screen, Chore Chart, Meal Plan, Wall Plan | Seamlessly Sync Multiple Calendar Apps to Keep Family Organized, Display Memories with Digital Frame, No Subscription Fees.",
+    "rating": 4.5,
+    "review_count": 848,
+    "affiliate_url": "https://www.amazon.com/dp/B0HNF4LWW3?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Pq+2F3-oL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Clean desk staple holding 4.5 stars across 848+ everyday users.",
+    "featured_score": 84.0
   },
   {
     "asin": "B0C8PR4W22",
@@ -189,6 +452,66 @@
     "featured_score": 83.2
   },
   {
+    "asin": "B0HDSZ59PN",
+    "rank": 5,
+    "category": "Appliances",
+    "source_list": "new_releases",
+    "title": "Feelfunn 3.2 Cu. Ft. Beverage Refrigerator, 126-Can Mini Fridge, 34-64°F | Glass Door Beverage Cooler, 4 Adjustable Shelves, Quiet 36dB, for Bedroom Office Dorm Bar RV, Black",
+    "rating": 4.4,
+    "review_count": 814,
+    "affiliate_url": "https://www.amazon.com/dp/B0HDSZ59PN?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71XgWYUudkL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (814+ reviews at 4.4 stars).",
+    "featured_score": 83.0
+  },
+  {
+    "asin": "B07V3LB5DN",
+    "rank": 8,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Vortex Crossfire HD 10x42 Binoculars | HD Optics, Tripod Adaptable, Waterproof, Fogproof, Shockproof, Included GlassPak Harness - Unlimited, Unconditional Warranty",
+    "rating": 4.8,
+    "review_count": 4084,
+    "affiliate_url": "https://www.amazon.com/dp/B07V3LB5DN?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91qe50c4eJL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.8 stars across 4.1k+ reviews.",
+    "featured_score": 82.6
+  },
+  {
+    "asin": "B0HNK7375R",
+    "rank": 10,
+    "category": "Computers & Accessories",
+    "source_list": "new_releases",
+    "title": "15.6 Inch Laptop Computer, N4020, 4GB DDR4 RAM, 128GB eMMC,with Windows 11 | With Office 365, LPDDR4 RAM, 180° Lay-Flat, Type-C PD Fast Charging, Thin & Lightweight for Students, Home & Office, Sliver",
+    "rating": 4.8,
+    "review_count": 2014,
+    "affiliate_url": "https://www.amazon.com/dp/B0HNK7375R?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/715wftGSfcL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.8 stars across 2.0k+ user reviews.",
+    "featured_score": 78.5
+  },
+  {
     "asin": "B0DZHR44J9",
     "rank": 28,
     "category": "Electronics",
@@ -209,6 +532,47 @@
     ],
     "why_recommended": "All-day noise cancellation and travel comfort trusted by 23k+ reviewers at 4.5 stars.",
     "featured_score": 77.0
+  },
+  {
+    "asin": "B0HBZDMF7J",
+    "rank": 2,
+    "category": "Automotive & Travel",
+    "source_list": "new_releases",
+    "title": "HALO Bolt AIR 1500A Jump Starter, Air Compressor, Power Bank, LED Light, Black",
+    "rating": 4.7,
+    "review_count": 6394,
+    "affiliate_url": "https://www.amazon.com/dp/B0HBZDMF7J?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71r0UqmEFgL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc"
+    ],
+    "why_recommended": "Practical glovebox insurance for dead winter batteries, trusted by 6.4k+ drivers at 4.7 stars.",
+    "featured_score": 76.2
+  },
+  {
+    "asin": "B0HL7PDD6F",
+    "rank": 5,
+    "category": "Music & Audio",
+    "source_list": "new_releases",
+    "title": "Karaoke Machine for Adults, 500W Party Speaker with Dual 6.5\" Subwoofer | Auto Pitch Correction,Bass/Treble Adjustment, 0 Delay Mics, Bluetooth 5.3, Retro Leather Design, 36H Playtime, TV Connection",
+    "rating": 4.4,
+    "review_count": 356,
+    "affiliate_url": "https://www.amazon.com/dp/B0HL7PDD6F?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81mReKnn0DL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.4 stars across 356+ reviews.",
+    "featured_score": 74.0
   },
   {
     "asin": "B09XHYNHB2",
@@ -256,6 +620,46 @@
     "featured_score": 70.0
   },
   {
+    "asin": "B0C6N72X5Y",
+    "rank": 3,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Vortex Triumph HD 10x42 Binoculars | HD Optics, Tripod Adaptable, Waterproof, Fogproof, Shockproof, Included Glasspak Harness - Unlimited, Unconditional Warranty",
+    "rating": 4.7,
+    "review_count": 2469,
+    "affiliate_url": "https://www.amazon.com/dp/B0C6N72X5Y?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91zmxNywaaL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.7 stars across 2.5k+ reviews.",
+    "featured_score": 67.6
+  },
+  {
+    "asin": "B08ZK2BHP2",
+    "rank": 15,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Amazon eero 6+ mesh wifi system - Supports internet plans up to a Gigabit, Coverage up to 4,500 sq. ft., Connect 75+ devices, 3-pack",
+    "rating": 4.4,
+    "review_count": 10649,
+    "affiliate_url": "https://www.amazon.com/dp/B08ZK2BHP2?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/41jFAdQ-O+L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.4 stars across 10k+ user reviews.",
+    "featured_score": 66.0
+  },
+  {
     "asin": "B0HJB69GJL",
     "rank": 16,
     "category": "Electronics",
@@ -278,6 +682,46 @@
     "featured_score": 62.6
   },
   {
+    "asin": "B09PRB1MZM",
+    "rank": 6,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "TP-Link Deco X55 AX3000 WiFi 6 Mesh System, Deco X55(3-pack) | Covers up to 6500 Sq.Ft. , Replaces Wireless Router and Extender, 3 Gigabit ports per unit, supports Ethernet Backhaul",
+    "rating": 4.4,
+    "review_count": 17389,
+    "affiliate_url": "https://www.amazon.com/dp/B09PRB1MZM?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61D7vtclcsL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.4 stars across 17k+ user reviews.",
+    "featured_score": 60.6
+  },
+  {
+    "asin": "B0B3JSRZFJ",
+    "rank": 10,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Nikon PROSTAFF P3 10x42 Binocular | Waterproof, fogproof, rubber-armored Full-Size Binocular, wide field of view & long eye relief | Official Nikon USA Model",
+    "rating": 4.7,
+    "review_count": 602,
+    "affiliate_url": "https://www.amazon.com/dp/B0B3JSRZFJ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71LpDkMQzSL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.7 stars across 602+ reviews.",
+    "featured_score": 59.8
+  },
+  {
     "asin": "B0FWFJ5Q2Z",
     "rank": 1,
     "category": "Tools & Home Improvement",
@@ -296,6 +740,47 @@
     ],
     "why_recommended": "Clear 2K home check-ins and motion alerts with quick setup (4.6 stars from 664+ buyers).",
     "featured_score": 59.7
+  },
+  {
+    "asin": "B0HNJ7Y4ZV",
+    "rank": 17,
+    "category": "Office & Desk",
+    "source_list": "new_releases",
+    "title": "AI Translation Earbuds Real Time 165 Languages 80H Playtime Translator Ear Buds Audifonos Traductores Inglés Español Wireless Earphones Bluetooth AI Headphone for Travel Meeting Learning K08",
+    "rating": 4.8,
+    "review_count": 235,
+    "affiliate_url": "https://www.amazon.com/dp/B0HNJ7Y4ZV?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61wjng9zCcL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Clean desk staple holding 4.8 stars across 235+ everyday users.",
+    "featured_score": 59.6
+  },
+  {
+    "asin": "B0HCY1RR17",
+    "rank": 2,
+    "category": "Baby Products",
+    "source_list": "new_releases",
+    "title": "Cumbor 29.2–43\" No Bottom Bar Baby Gate, Auto Close Dog Gate Indoor, White | Hardware Mount(Drill Only), Dual-Lock Safety, One-Hand Operation, Wide Walk-Through Access for Stairs, Doorways & Hallways",
+    "rating": 4.7,
+    "review_count": 2064,
+    "affiliate_url": "https://www.amazon.com/dp/B0HCY1RR17?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Q6YLNyWfL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids",
+      "pet_parent"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (2.1k+ reviews at 4.7 stars).",
+    "featured_score": 59.0
   },
   {
     "asin": "B0FHLPS8ZF",
@@ -320,6 +805,126 @@
     "featured_score": 59.0
   },
   {
+    "asin": "B0HH95ZZ1B",
+    "rank": 24,
+    "category": "Music & Audio",
+    "source_list": "new_releases",
+    "title": "Karaoke Machine with Lyrics Display, 10.1\" HD Screen, 2 Wireless Microphone | Supports WiFi HDMI Bluetooth USB TF Echo, Portable Karaoke System for Adults, Home Outdoor Party Birthday Gifts",
+    "rating": 4.6,
+    "review_count": 283,
+    "affiliate_url": "https://www.amazon.com/dp/B0HH95ZZ1B?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vB6eWlcXL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.6 stars across 283+ reviews.",
+    "featured_score": 58.3
+  },
+  {
+    "asin": "B0C6RBS846",
+    "rank": 29,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Amazon eero Pro 7 tri-band mesh Wi-Fi 7 router - Supports internet plans up to 5 Gbps, Coverage up to 2,000 sq. ft., 1-pack",
+    "rating": 4.4,
+    "review_count": 1604,
+    "affiliate_url": "https://www.amazon.com/dp/B0C6RBS846?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/41ku--2PeUL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.4 stars across 1.6k+ user reviews.",
+    "featured_score": 58.2
+  },
+  {
+    "asin": "B0H7XCBHY7",
+    "rank": 22,
+    "category": "Automotive & Travel",
+    "source_list": "new_releases",
+    "title": "EUHOMY 23QT 12 Volt Refrigerator, -4℉~68℉ Electric Cooler for Car | No Ice Needed, 12V&100-240V, Compressor Cooling, ECO/MAX Modes, 3-Level Battery Protection, Truck/Travel/Home Use,Low Noise",
+    "rating": 4.5,
+    "review_count": 2549,
+    "affiliate_url": "https://www.amazon.com/dp/B0H7XCBHY7?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71sAl-mCYWL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (2.5k+ reviews at 4.5 stars).",
+    "featured_score": 56.2
+  },
+  {
+    "asin": "B0HG3MQDWP",
+    "rank": 6,
+    "category": "Toys & Games",
+    "source_list": "new_releases",
+    "title": "Pokémon TCG: Mega Evolution—Delta Reign Elite Trainer Box",
+    "rating": 4.8,
+    "review_count": 230,
+    "affiliate_url": "https://www.amazon.com/dp/B0HG3MQDWP?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91eCZVMy79L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.8 stars across 230+ family reviews.",
+    "featured_score": 54.4
+  },
+  {
+    "asin": "B08G4Y6C65",
+    "rank": 16,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "TOMLOV DM9 7\" Digital Coin Microscope 1200X, Soldering Scope for Adults | Metal Base, Ultra-Precise Focus, 12MP Photo/1080P Video, 10 LEDs, Error Coin View, PCB Repair, for Collectors, PC View, 16GB",
+    "rating": 4.4,
+    "review_count": 3452,
+    "affiliate_url": "https://www.amazon.com/dp/B08G4Y6C65?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71OW7SX5sXL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.4 stars across 3.5k+ reviews.",
+    "featured_score": 53.4
+  },
+  {
+    "asin": "B0HH8F7R3B",
+    "rank": 29,
+    "category": "Automotive & Travel",
+    "source_list": "new_releases",
+    "title": "NQOQN Custom Fit Floor Mats for Ford Explorer (6 Seats) 2020-2026 2027 | All Weather TPE Floor Liners with Trunk Mat & Backrest Protectors & Door Sill Guard | Odorless Full Set Interior Accessories",
+    "rating": 4.7,
+    "review_count": 607,
+    "affiliate_url": "https://www.amazon.com/dp/B0HH8F7R3B?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71NuTKAdOXL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.7 stars across 607+ traveler reviews.",
+    "featured_score": 51.5
+  },
+  {
     "asin": "B015TKUPIC",
     "rank": 18,
     "category": "Automotive & Travel",
@@ -339,6 +944,48 @@
     ],
     "why_recommended": "Practical glovebox insurance for dead winter batteries, trusted by 130k+ drivers at 4.6 stars.",
     "featured_score": 50.7
+  },
+  {
+    "asin": "B0F3GWXLTS",
+    "rank": 28,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Nintendo Switch 2 System",
+    "rating": 4.7,
+    "review_count": 6432,
+    "affiliate_url": "https://www.amazon.com/dp/B0F3GWXLTS?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/714-Fh3ngmL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.7 stars across 6.4k+ player reviews.",
+    "featured_score": 48.9
+  },
+  {
+    "asin": "B07QR6Z1JB",
+    "rank": 18,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface | 1 XLR Mic Preamp, 1 Hi-Z Instrument Input, 24-Bit/192kHz, 56dB Gain Range, Air Mode, macOS/Windows/iPadOS Compatible",
+    "rating": 4.6,
+    "review_count": 29696,
+    "affiliate_url": "https://www.amazon.com/dp/B07QR6Z1JB?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/613veRuWtmL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk",
+      "travel_edc",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable A16 tablet speed for reading, streaming, and travel, proven by 29k+ ratings at 4.6 stars.",
+    "featured_score": 48.7
   },
   {
     "asin": "B07PQFT83F",
@@ -403,6 +1050,27 @@
     ],
     "why_recommended": "Dependable A16 tablet speed for reading, streaming, and travel, proven by 13k+ ratings at 4.6 stars.",
     "featured_score": 47.2
+  },
+  {
+    "asin": "B0HP9DQ9SB",
+    "rank": 2,
+    "category": "Music & Audio",
+    "source_list": "new_releases",
+    "title": "Karaoke Machine with 2 Mics for Adults & Kids, Karaoke Set for Home Party | Automatic Bass&Treble Adjustment, 0 Delay Mics, 24H+ Use, Splash-Resistant, 8 Lights mode, Karaoke Mode/Stage Subwoofers",
+    "rating": 4.7,
+    "review_count": 746,
+    "affiliate_url": "https://www.amazon.com/dp/B0HP9DQ9SB?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81UQnHAwyuL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.7 stars across 746+ reviews.",
+    "featured_score": 47.0
   },
   {
     "asin": "B0H695NSK3",
@@ -488,6 +1156,49 @@
     "featured_score": 44.9
   },
   {
+    "asin": "B0FY7DGYSK",
+    "rank": 11,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "NKBZEB Night Vision Goggles - 5W Upgraded 4K HD IR Binoculars - 8X Digital Zoom, Rechargeable Binoculars with Camera Built in, 32GB Card to Save Photos and Videos, Flashlight (Black)",
+    "rating": 4.8,
+    "review_count": 704,
+    "affiliate_url": "https://www.amazon.com/dp/B0FY7DGYSK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zXER+b2mL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Bright rechargeable tactical beam built for gloveboxes, dog walks, and power outages.",
+    "featured_score": 44.0
+  },
+  {
+    "asin": "B0H94RZQYJ",
+    "rank": 15,
+    "category": "Patio, Lawn & Garden",
+    "source_list": "new_releases",
+    "title": "JoyBear Wireless Meat Thermometer, 2 Probes, Smart Base, 6 Sensors | APP Control & Real-Time Alert, Commercial-Grade NIST Certified Accuracy, for Restaurant Kitchen, BBQ/Grill/Oven",
+    "rating": 4.6,
+    "review_count": 1418,
+    "affiliate_url": "https://www.amazon.com/dp/B0H94RZQYJ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61THwSeV3hL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Outdoor staple holding 4.6 stars across 1.4k+ homeowner reviews.",
+    "featured_score": 43.9
+  },
+  {
     "asin": "B0GS5M96KD",
     "rank": 6,
     "category": "Tools & Home Improvement",
@@ -509,6 +1220,68 @@
     ],
     "why_recommended": "Compact 100W GaN charging block that powers laptops and phones from one wall outlet.",
     "featured_score": 43.0
+  },
+  {
+    "asin": "B0H75KM376",
+    "rank": 15,
+    "category": "Pet Supplies",
+    "source_list": "new_releases",
+    "title": "Pawtners 32'' XXL Heated Outdoor Cat House for Outside feral Cats Winter | All Metal Frame Insulated Weatherproof Cat Shelter with Heated Pad, Elevated Feet & Escape Door, Warm Kitty Stray Cat House",
+    "rating": 4.4,
+    "review_count": 491,
+    "affiliate_url": "https://www.amazon.com/dp/B0H75KM376?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81B9HVD9gZL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pet-parent staple with 4.4 stars across 491+ repeat buyers.",
+    "featured_score": 43.0
+  },
+  {
+    "asin": "B0GVYMQ3GT",
+    "rank": 21,
+    "category": "Phone & Mobile Gear",
+    "source_list": "new_releases",
+    "title": "Anker MagGo 2 Pro Power Bank, Qi2.2 25W 10000mAh Magnetic Portable Charger | MagSafe-Compatible Power Bank with Active Cooling Fan,Smart Display&Stand,45W Max Recharge,for iphone18 Pro Max/iphone Series",
+    "rating": 4.4,
+    "review_count": 893,
+    "affiliate_url": "https://www.amazon.com/dp/B0GVYMQ3GT?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61fLnuU-3iL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "Compact 100W GaN charging block that powers laptops and phones from one wall outlet.",
+    "featured_score": 43.0
+  },
+  {
+    "asin": "B07QB79SN6",
+    "rank": 5,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Elikliv Microscope, LCD Digital Coin Microscope 1000x, Coin Magnifier with 8 Adjustable LED Lights, PC View Compatible with Windows, EDM4, 4.3 Inch",
+    "rating": 4.5,
+    "review_count": 10895,
+    "affiliate_url": "https://www.amazon.com/dp/B07QB79SN6?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61AjJNpELNL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.5 stars across 10k+ reviews.",
+    "featured_score": 42.8
   },
   {
     "asin": "B00UXG4WR8",
@@ -551,6 +1324,26 @@
     ],
     "why_recommended": "Targeted home pest control that works reliably without guesswork (36k+ reviews at 4.7 stars).",
     "featured_score": 42.1
+  },
+  {
+    "asin": "B0GT4RKVK1",
+    "rank": 1,
+    "category": "Baby Products",
+    "source_list": "new_releases",
+    "title": "Momcozy BreezyClear™ 2-in-1 Electric Nasal Aspirator for Baby with Spray | 4 Adjustable Levels of Hospital-Grade 65kPa Suction, Quiet & Portable Nose Cleaner with Light & Music",
+    "rating": 4.6,
+    "review_count": 953,
+    "affiliate_url": "https://www.amazon.com/dp/B0GT4RKVK1?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61sNxtgVa1L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (953+ reviews at 4.6 stars).",
+    "featured_score": 41.5
   },
   {
     "asin": "B009PCI2JU",
@@ -636,6 +1429,28 @@
     "featured_score": 40.7
   },
   {
+    "asin": "B0756BXDTX",
+    "rank": 2,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Occer 12x25 Compact Binoculars for Adults and Kids | High Powered, Easy Focus, Large Eyepiece for Bird Watching, Cruise Ship, Outdoor Hunting, Travel, Sightseeing",
+    "rating": 4.4,
+    "review_count": 34062,
+    "affiliate_url": "https://www.amazon.com/dp/B0756BXDTX?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81fvBnvPpvL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc",
+      "outdoors_fitness",
+      "family_kids"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.4 stars across 34k+ reviews.",
+    "featured_score": 40.5
+  },
+  {
     "asin": "B06ZY9LP74",
     "rank": 13,
     "category": "Office & Desk",
@@ -655,6 +1470,27 @@
     ],
     "why_recommended": "Practical household restock worth grabbing in bulk, backed by 25k+ ratings at 4.6 stars.",
     "featured_score": 40.4
+  },
+  {
+    "asin": "B002G9UD8C",
+    "rank": 15,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
+    "rating": 4.8,
+    "review_count": 52422,
+    "affiliate_url": "https://www.amazon.com/dp/B002G9UD8C?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71OG5R-tfYL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter"
+    ],
+    "why_recommended": "Wardrobe staple backed by 52k+ buyer reviews at 4.8 stars.",
+    "featured_score": 40.0
   },
   {
     "asin": "B09FFQN924",
@@ -698,6 +1534,47 @@
     "featured_score": 39.9
   },
   {
+    "asin": "B0FQJH54TR",
+    "rank": 4,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "DJI Mic Mini (2 TX + 1 Mobile RX), Ultralight, Active Noise Cancelling | Wireless Lavalier Microphone for iPhone 17/16/15 & Android/PC/Tablet, Plug-and-Play, 300m Transmission, Youtube, Vlog",
+    "rating": 4.7,
+    "review_count": 27698,
+    "affiliate_url": "https://www.amazon.com/dp/B0FQJH54TR?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51JP03zQsTL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.7 stars across 27k+ reviews.",
+    "featured_score": 39.8
+  },
+  {
+    "asin": "B0D1VJMSQG",
+    "rank": 5,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Karaoke Machine, Portable Bluetooth Speaker with 2 Wireless Microphones for Adults & Kids with Lights, Karaoke Microphone with PA System Supports USB/TF/FM/AUX for Home Party Home System Packages",
+    "rating": 4.4,
+    "review_count": 3677,
+    "affiliate_url": "https://www.amazon.com/dp/B0D1VJMSQG?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81lYtLYZFkL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.4 stars across 3.7k+ reviews.",
+    "featured_score": 39.8
+  },
+  {
     "asin": "B072FVQNWM",
     "rank": 12,
     "category": "Office & Desk",
@@ -718,6 +1595,26 @@
     ],
     "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (66k+ reviews at 4.8 stars).",
     "featured_score": 39.8
+  },
+  {
+    "asin": "B0GC7ZLVWL",
+    "rank": 7,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "HEYDUDE Men's Wally Amazon Exclusive Styles Slip On Loafer | Easy On Shoe | Breathable Textile Upper, Elastic Laces, Cushioned Ankle Collar, Removable Foam Insole, Flexible EVA Outsole, Travel Ready",
+    "rating": 4.7,
+    "review_count": 9590,
+    "affiliate_url": "https://www.amazon.com/dp/B0GC7ZLVWL?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71GGCWNryjL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 9.6k+ buyer reviews at 4.7 stars.",
+    "featured_score": 39.6
   },
   {
     "asin": "B00J00X5YO",
@@ -783,6 +1680,47 @@
     "featured_score": 39.0
   },
   {
+    "asin": "B0F2GYMC8H",
+    "rank": 20,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Meta Quest 3S 128GB | VR Headset — Golf+ Included — Tee Off in VR | VR Gaming, High-Definition Resolution, Lightweight Design, Enhanced Haptics, Action Button, 8GB RAM, VR Headset",
+    "rating": 4.6,
+    "review_count": 6932,
+    "affiliate_url": "https://www.amazon.com/dp/B0F2GYMC8H?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61B-A4JhE9L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.6 stars across 6.9k+ player reviews.",
+    "featured_score": 39.0
+  },
+  {
+    "asin": "B099NTP451",
+    "rank": 6,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Ashthorpe 30-inch Kids Acoustic Guitar (Blue), Beginner Starter Kit with Gig Bag, Extra Strings, Strap, Picks, and Lessons",
+    "rating": 4.4,
+    "review_count": 9361,
+    "affiliate_url": "https://www.amazon.com/dp/B099NTP451?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81p19Wvd4cL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.4 stars across 9.4k+ reviews.",
+    "featured_score": 38.8
+  },
+  {
     "asin": "B00VBP8QPO",
     "rank": 6,
     "category": "Appliances",
@@ -802,6 +1740,28 @@
     ],
     "why_recommended": "Targeted home pest control that works reliably without guesswork (46k+ reviews at 4.7 stars).",
     "featured_score": 38.5
+  },
+  {
+    "asin": "B0CJRTRRTG",
+    "rank": 4,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "20x50 High Powered Binoculars for Adults, Waterproof Compact Binoculars with Low Light Vision for Bird Watching Hunting Camping Travel Cruise Hiking Sports Stargazing, Christmas Birthday Gifts for Men",
+    "rating": 4.4,
+    "review_count": 5834,
+    "affiliate_url": "https://www.amazon.com/dp/B0CJRTRRTG?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71EnkUZ5D-L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.4 stars across 5.8k+ reviews.",
+    "featured_score": 38.4
   },
   {
     "asin": "B071NFVVNG",
@@ -977,6 +1937,46 @@
     "featured_score": 37.6
   },
   {
+    "asin": "B0CL7J12YK",
+    "rank": 12,
+    "category": "Phone & Mobile Gear",
+    "source_list": "bestsellers",
+    "title": "Apple Pencil (USB-C): Device Compatibility Check Required | Pixel-Perfect Precision, Tilt Sensitivity, Perfect for Note-Taking, Drawing, & Signing Documents. Charges and Pairs w/ USB-C",
+    "rating": 4.5,
+    "review_count": 13085,
+    "affiliate_url": "https://www.amazon.com/dp/B0CL7J12YK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/41s9DmRSgcL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Everyday mobile carry essential backed by 13k+ ratings at 4.5 stars.",
+    "featured_score": 37.6
+  },
+  {
+    "asin": "B0GY5ZVJ3C",
+    "rank": 7,
+    "category": "Toys & Games",
+    "source_list": "new_releases",
+    "title": "Tamagotchi Paradise - Neon Planets",
+    "rating": 4.7,
+    "review_count": 1698,
+    "affiliate_url": "https://www.amazon.com/dp/B0GY5ZVJ3C?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81zTFJFHIZL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.7 stars across 1.7k+ family reviews.",
+    "featured_score": 37.5
+  },
+  {
     "asin": "B00GZKC6DS",
     "rank": 9,
     "category": "Automotive & Travel",
@@ -1016,6 +2016,47 @@
     ],
     "why_recommended": "Targeted home pest control that works reliably without guesswork (41k+ reviews at 4.7 stars).",
     "featured_score": 37.2
+  },
+  {
+    "asin": "B0HHRR39BK",
+    "rank": 9,
+    "category": "Fashion & Accessories",
+    "source_list": "new_releases",
+    "title": "Lauweion Women Solid Basic Fleece Letter Loose Hoodie Sweatshirt Long Sleeve Kangaroo Pocket Drop Shoulder Pullovers Top",
+    "rating": 4.4,
+    "review_count": 4352,
+    "affiliate_url": "https://www.amazon.com/dp/B0HHRR39BK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81ZCQFpny5L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter"
+    ],
+    "why_recommended": "Wardrobe staple backed by 4.4k+ buyer reviews at 4.4 stars.",
+    "featured_score": 37.2
+  },
+  {
+    "asin": "0545791448",
+    "rank": 12,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "Harry Potter and the Half-Blood Prince: The Illustrated Edition (Harry Potter, Book 6)",
+    "rating": 4.4,
+    "review_count": 560,
+    "affiliate_url": "https://www.amazon.com/dp/0545791448?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91b-XpZ-RxL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (560+ reviews at 4.4 stars).",
+    "featured_score": 37.0
   },
   {
     "asin": "B00FLYWNYQ",
@@ -1064,6 +2105,46 @@
     "featured_score": 36.8
   },
   {
+    "asin": "B0DXXYS4BJ",
+    "rank": 5,
+    "category": "Electronics",
+    "source_list": "bestsellers",
+    "title": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi - Free & Live Local News, Sports",
+    "rating": 4.6,
+    "review_count": 26913,
+    "affiliate_url": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CBWyQfKhL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Well-reviewed tech essential holding 4.6 stars across 26k+ ratings (top 5 in its category).",
+    "featured_score": 36.8
+  },
+  {
+    "asin": "B0H5YVQQ3T",
+    "rank": 1,
+    "category": "Pet Supplies",
+    "source_list": "new_releases",
+    "title": "Minties Mint Dental Chews for Dogs, Medium 25-50 lbs, 50 count | Vet-recommended mint chew for medium dogs 25-50 lbs; scrubs teeth; helps reduce plaque, tartar & bad breath; 50 count",
+    "rating": 4.6,
+    "review_count": 17226,
+    "affiliate_url": "https://www.amazon.com/dp/B0H5YVQQ3T?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71tQJmSzGuL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pet-parent staple with 4.6 stars across 17k+ repeat buyers.",
+    "featured_score": 36.5
+  },
+  {
     "asin": "B0DQYP1L95",
     "rank": 2,
     "category": "Health & Household",
@@ -1083,6 +2164,67 @@
     ],
     "why_recommended": "Practical household restock worth grabbing in bulk, backed by 238k+ ratings at 4.8 stars.",
     "featured_score": 36.5
+  },
+  {
+    "asin": "B0BMFQP2ZZ",
+    "rank": 8,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "FIFINE AmpliGame AM8 USB/XLR Dynamic Microphone for Gaming Streaming | Podcast Mic with RGB Light, Mute Button, Headphones Jack, Desktop Stand, for Vocal Recording Singing YouTube",
+    "rating": 4.5,
+    "review_count": 12520,
+    "affiliate_url": "https://www.amazon.com/dp/B0BMFQP2ZZ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71k6li+9vFL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.5 stars across 12k+ reviews.",
+    "featured_score": 36.5
+  },
+  {
+    "asin": "B01KTUMBOI",
+    "rank": 6,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "Legendary Whitetails Mens Flannel Long Sleeve Button Down 100% Cotton Shirt",
+    "rating": 4.6,
+    "review_count": 98686,
+    "affiliate_url": "https://www.amazon.com/dp/B01KTUMBOI?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81l5ZD2Gg8L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 98k+ buyer reviews at 4.6 stars.",
+    "featured_score": 36.4
+  },
+  {
+    "asin": "B0HQ178T5C",
+    "rank": 9,
+    "category": "Baby Products",
+    "source_list": "new_releases",
+    "title": "Kincongi Bed Rail for Toddlers, 71 Inch Swing Down Toddler Bed Rails | Wider U-Shape Base, Breathable Baby Bed Rail Guard for King, Queen, Full, Twin Bed Rail for Baby",
+    "rating": 4.7,
+    "review_count": 1635,
+    "affiliate_url": "https://www.amazon.com/dp/B0HQ178T5C?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71SVUpO5jDL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-approved essential rated 4.7 stars across 1.6k+ family reviews.",
+    "featured_score": 36.2
   },
   {
     "asin": "B07SCL613T",
@@ -1126,6 +2268,27 @@
     "featured_score": 35.9
   },
   {
+    "asin": "B083ZCWWWK",
+    "rank": 14,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "RockJam RJ5061 61 Key Keyboard Piano Kit with Stand, Bench & Headphones | Beginner electric keyboard piano set with pitch bend, LED panel, Simply Piano lessons and note stickers, all included",
+    "rating": 4.5,
+    "review_count": 10881,
+    "affiliate_url": "https://www.amazon.com/dp/B083ZCWWWK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81WVbsnnrcL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "wfh_desk",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.5 stars across 10k+ reviews.",
+    "featured_score": 35.9
+  },
+  {
     "asin": "B085DV8T75",
     "rank": 2,
     "category": "Home & Kitchen",
@@ -1149,6 +2312,27 @@
     "featured_score": 35.8
   },
   {
+    "asin": "B0B4KK73NB",
+    "rank": 3,
+    "category": "Sports & Outdoors",
+    "source_list": "bestsellers",
+    "title": "Headlamp Rechargeable 2PCS, 230° Wide Beam Head Lamp LED with Motion Sensor for Adults - Camping Accessories Gear, Waterproof Head Light Flashlight for Hiking, Running, Repairing, Fishing, Cycling",
+    "rating": 4.4,
+    "review_count": 17998,
+    "affiliate_url": "https://www.amazon.com/dp/B0B4KK73NB?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YBoQtYZVL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Bright rechargeable tactical beam built for gloveboxes, dog walks, and power outages.",
+    "featured_score": 35.5
+  },
+  {
     "asin": "B08V6JB9R7",
     "rank": 10,
     "category": "Appliances",
@@ -1167,6 +2351,26 @@
     ],
     "why_recommended": "Targeted home pest control that works reliably without guesswork (14k+ reviews at 4.7 stars).",
     "featured_score": 35.4
+  },
+  {
+    "asin": "B0018QS5HU",
+    "rank": 14,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "Levi's Men's 505 Regular Fit Jeans | (Also Available in Big & Tall)",
+    "rating": 4.5,
+    "review_count": 33794,
+    "affiliate_url": "https://www.amazon.com/dp/B0018QS5HU?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51XquqDhOgL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 33k+ buyer reviews at 4.5 stars.",
+    "featured_score": 35.0
   },
   {
     "asin": "B005OB3E30",
@@ -1209,6 +2413,50 @@
     "featured_score": 34.7
   },
   {
+    "asin": "B0FY6Y9WZT",
+    "rank": 1,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "PlayStation DualSense™ Wireless Controller – Midnight Black - For PS5, PC, MAC & Mobile",
+    "rating": 4.7,
+    "review_count": 52135,
+    "affiliate_url": "https://www.amazon.com/dp/B0FY6Y9WZT?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61GNEp3auhL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.7 stars across 52k+ player reviews.",
+    "featured_score": 34.5
+  },
+  {
+    "asin": "B01N05APQY",
+    "rank": 1,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Nespresso Capsules Vertuo, Variety Pack, Medium and Dark Roast Coffee, 30 Count Coffee Pods, Brews 7.8 oz.",
+    "rating": 4.8,
+    "review_count": 68259,
+    "affiliate_url": "https://www.amazon.com/dp/B01N05APQY?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/715720Nw5fL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.8 stars across 68k+ buyers.",
+    "featured_score": 34.2
+  },
+  {
     "asin": "B008KJEYLO",
     "rank": 7,
     "category": "Baby Products",
@@ -1229,6 +2477,26 @@
     "featured_score": 34.1
   },
   {
+    "asin": "B0CTDJ45M4",
+    "rank": 27,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "JBL PartyBox Wireless Mic - 2X Digital Wireless Microphones, Rechargeable Battery (20hrs - 700mAh), Clear Voice, Crisp Sound, Stable 2.4GHz Connection, Compatible with All PartyBox Speakers (Black)",
+    "rating": 4.7,
+    "review_count": 3367,
+    "affiliate_url": "https://www.amazon.com/dp/B0CTDJ45M4?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Yl89uADxL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.7 stars across 3.4k+ reviews.",
+    "featured_score": 34.0
+  },
+  {
     "asin": "B0H5W8DR5K",
     "rank": 7,
     "category": "Tools & Home Improvement",
@@ -1247,6 +2515,27 @@
     ],
     "why_recommended": "Weatherproof outdoor holiday lighting built to survive winter setups (2.3k+ buyer ratings).",
     "featured_score": 33.9
+  },
+  {
+    "asin": "B0HJWYB7FT",
+    "rank": 17,
+    "category": "Baby Products",
+    "source_list": "new_releases",
+    "title": "Foldable 5 in 1 Baby Walker for Boys Girls 6–12 Months, Bouncer, Activity Center, Feeding Tray, Push Walker, Rocker, Removable Footrest and Music, Adjustable Walker with Wheels for Toddler Infant",
+    "rating": 4.6,
+    "review_count": 1152,
+    "affiliate_url": "https://www.amazon.com/dp/B0HJWYB7FT?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61mWaIGpSVL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "outdoors_fitness",
+      "family_kids"
+    ],
+    "why_recommended": "Folds flat for tailgates and porches while giving real rocking comfort (1.2k+ reviews at 4.6 stars).",
+    "featured_score": 33.8
   },
   {
     "asin": "B087GMJXMC",
@@ -1289,6 +2578,48 @@
     "featured_score": 33.6
   },
   {
+    "asin": "B0DFCH3C4W",
+    "rank": 10,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Anker 140W Max 4-Port GaN Charging Blocks,Smart Display for Macbook Charger | Fast Charger USB C Adapter with Touch Controls for MacBook, iPad, iPhone 18 Pro / 17 (5 ft Cable Included, Not a Power Bank)",
+    "rating": 4.4,
+    "review_count": 3934,
+    "affiliate_url": "https://www.amazon.com/dp/B0DFCH3C4W?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71TNYvW23mL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "Dependable A16 tablet speed for reading, streaming, and travel, proven by 3.9k+ ratings at 4.4 stars.",
+    "featured_score": 33.6
+  },
+  {
+    "asin": "B0F1HX3WXX",
+    "rank": 3,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "XBOX Wireless Gaming Controller | Carbon Black | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, USB-C, Play across Console & PC & Cloud Devices",
+    "rating": 4.5,
+    "review_count": 3701,
+    "affiliate_url": "https://www.amazon.com/dp/B0F1HX3WXX?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61MepKvTfNL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.5 stars across 3.7k+ player reviews.",
+    "featured_score": 33.5
+  },
+  {
     "asin": "B0BFC7WQ6R",
     "rank": 11,
     "category": "Home & Kitchen",
@@ -1307,6 +2638,48 @@
     ],
     "why_recommended": "Dependable home upgrade with 4.5 stars across 47k+ verified reviews.",
     "featured_score": 33.5
+  },
+  {
+    "asin": "B0BJ13K7FR",
+    "rank": 4,
+    "category": "Baby Products",
+    "source_list": "bestsellers",
+    "title": "Pampers Sensitive Baby Wipes, Unscented, Fragrance Free, Clinically Proven, Water Based, Hypoallergenic, Multi-Use, Hand Wipes, 1008 Wipes Total (18X Flip-Top Packs)",
+    "rating": 4.8,
+    "review_count": 243298,
+    "affiliate_url": "https://www.amazon.com/dp/B0BJ13K7FR?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81D6rLu8RmL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 243k+ reviews at 4.8 stars.",
+    "featured_score": 33.4
+  },
+  {
+    "asin": "B0H8PV379M",
+    "rank": 6,
+    "category": "Office & Desk",
+    "source_list": "new_releases",
+    "title": "Happy Planner 2027 Planner, Disc-Bound, Weekly & Monthly, Jan-Dec, Classic | Compact yearly planner, 3 extra months & 2 sticker sheets, 7\" x 9.25\", frosted cover, Dashboard Layout, Vintage Garden Tan",
+    "rating": 4.8,
+    "review_count": 1223,
+    "affiliate_url": "https://www.amazon.com/dp/B0H8PV379M?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81kY4ToS2lL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter"
+    ],
+    "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (1.2k+ reviews at 4.8 stars).",
+    "featured_score": 33.2
   },
   {
     "asin": "B084131T6G",
@@ -1391,6 +2764,52 @@
     "featured_score": 32.7
   },
   {
+    "asin": "B07Q1GHB5X",
+    "rank": 7,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Hontry 10x25 Compact Binoculars for Adults and Kids | Bird Watching, Travel, Cruise Ship, Sport Games, Theater, Concerts, Road Trip",
+    "rating": 4.5,
+    "review_count": 24654,
+    "affiliate_url": "https://www.amazon.com/dp/B07Q1GHB5X?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71p-bGgJhuL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "outdoors_fitness",
+      "family_kids"
+    ],
+    "why_recommended": "Quiet winter comfort pick rated 4.5 stars across 24k+ home reviews.",
+    "featured_score": 32.5
+  },
+  {
+    "asin": "1662545630",
+    "rank": 10,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "Peculiar Stars: A Novel",
+    "rating": 4.8,
+    "review_count": 9050,
+    "affiliate_url": "https://www.amazon.com/dp/1662545630?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81NXqLyf2oL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.8 stars across 9.1k+ reader ratings.",
+    "featured_score": 32.5
+  },
+  {
     "asin": "B0F7Z4QZTT",
     "rank": 11,
     "category": "Electronics",
@@ -1431,6 +2850,31 @@
     "featured_score": 32.0
   },
   {
+    "asin": "B0H48189S9",
+    "rank": 6,
+    "category": "Sports & Outdoors",
+    "source_list": "new_releases",
+    "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Dark Navy | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
+    "rating": 4.7,
+    "review_count": 208208,
+    "affiliate_url": "https://www.amazon.com/dp/B0H48189S9?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51N+-iIFlLL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 208k+ ratings at 4.7 stars.",
+    "featured_score": 31.8
+  },
+  {
     "asin": "B0BDF8CVBN",
     "rank": 6,
     "category": "Tools & Home Improvement",
@@ -1450,6 +2894,29 @@
       "kitchen_coffee"
     ],
     "why_recommended": "Stick-on rechargeable motion lighting that brightens dark pantries and closets in two minutes (51k+ reviews).",
+    "featured_score": 31.6
+  },
+  {
+    "asin": "B00N1YPXW2",
+    "rank": 13,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Logitech Creators Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, Podcasting, Studio and Computer Condenser Mic with Blue VO!CE effects, 4 Pickup Patterns, Plug and Play - Blackout",
+    "rating": 4.6,
+    "review_count": 57273,
+    "affiliate_url": "https://www.amazon.com/dp/B00N1YPXW2?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61IPJI9ezKL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 57k+ ratings at 4.6 stars.",
     "featured_score": 31.6
   },
   {
@@ -1516,6 +2983,72 @@
     "featured_score": 31.3
   },
   {
+    "asin": "B0DF472VMZ",
+    "rank": 6,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
+    "rating": 4.6,
+    "review_count": 16451,
+    "affiliate_url": "https://www.amazon.com/dp/B0DF472VMZ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/311JdFvhtVL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 16k+ ratings at 4.6 stars.",
+    "featured_score": 31.2
+  },
+  {
+    "asin": "B0HH4GTJYK",
+    "rank": 7,
+    "category": "Patio, Lawn & Garden",
+    "source_list": "new_releases",
+    "title": "PKFEDR Christmas Door Mat, Non Slip Front Welcome Mat Outdoor Indoor 17x30 | Heavy Duty Washable Holiday Doormat Traps Mud & Snow, Low Profile Five Trees Entry Mat for Your Entrance Patio & Porch Decor",
+    "rating": 4.8,
+    "review_count": 257,
+    "affiliate_url": "https://www.amazon.com/dp/B0HH4GTJYK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81lmpidH2ZL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Outdoor staple holding 4.8 stars across 257+ homeowner reviews.",
+    "featured_score": 31.2
+  },
+  {
+    "asin": "B0F3D55D5R",
+    "rank": 12,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Hollyland LARK A2(2TX+1RX+Charging Case) Wireless Microphone, AI Auto-Limit | Plug & Play, 42H Use, Detail-Rich Audio, AI Noise Cancellation, Mini Mic for iPhone17/16/15/Android, Vlog, Streaming",
+    "rating": 4.5,
+    "review_count": 5269,
+    "affiliate_url": "https://www.amazon.com/dp/B0F3D55D5R?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71fseEzo9kL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.5 stars across 5.3k+ reviews.",
+    "featured_score": 31.1
+  },
+  {
     "asin": "B08BR9HBZ3",
     "rank": 15,
     "category": "Kitchen & Dining",
@@ -1556,6 +3089,90 @@
     "featured_score": 31.0
   },
   {
+    "asin": "1546178775",
+    "rank": 27,
+    "category": "Books",
+    "source_list": "bestsellers",
+    "title": "Hunger Games 5-Book Hardcover Box Set (The Hunger Games, Catching Fire, Mockingjay, The Ballad of Songbirds and Snakes, Sunrise on the Reaping)",
+    "rating": 4.7,
+    "review_count": 748,
+    "affiliate_url": "https://www.amazon.com/dp/1546178775?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71pAc7zvfvL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything",
+      "pet_parent"
+    ],
+    "why_recommended": "Highly recommended read holding 4.7 stars across 748+ reader ratings.",
+    "featured_score": 31.0
+  },
+  {
+    "asin": "B09P1GB319",
+    "rank": 11,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "CRZ YOGA Butterluxe Leggings 25\" | Extremely Soft, Gentle Compression, Yoga, High Waisted, for Women",
+    "rating": 4.6,
+    "review_count": 19230,
+    "affiliate_url": "https://www.amazon.com/dp/B09P1GB319?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Isb40O6wL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 19k+ buyer reviews at 4.6 stars.",
+    "featured_score": 30.9
+  },
+  {
+    "asin": "B0007ZF4OA",
+    "rank": 8,
+    "category": "Sports & Outdoors",
+    "source_list": "bestsellers",
+    "title": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
+    "rating": 4.8,
+    "review_count": 52872,
+    "affiliate_url": "https://www.amazon.com/dp/B0007ZF4OA?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81LIVrFpRqL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Durable active gear trusted by 52k+ buyers at 4.8 stars.",
+    "featured_score": 30.7
+  },
+  {
+    "asin": "B003N1ZSYG",
+    "rank": 9,
+    "category": "Appliances",
+    "source_list": "bestsellers",
+    "title": "SAMSUNG Genuine Filter for Refrigerator Water and Ice, Carbon Block Filtration for Clean, Clear Drinking Water, 6-Month Life, HAF-CIN/EXP, 1 Pack",
+    "rating": 4.6,
+    "review_count": 47746,
+    "affiliate_url": "https://www.amazon.com/dp/B003N1ZSYG?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61g345FvK8L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (47k+ reviews at 4.6 stars).",
+    "featured_score": 30.7
+  },
+  {
     "asin": "B0G2KJ8V5R",
     "rank": 7,
     "category": "Toys & Games",
@@ -1575,6 +3192,71 @@
     ],
     "why_recommended": "Screen-free hands-on building gift kids keep coming back to, rated 4.8 stars.",
     "featured_score": 30.4
+  },
+  {
+    "asin": "B0BL7316GD",
+    "rank": 5,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Monster Energy Zero Ultra, Sugar Free Energy Drink, 16 Ounce | Pack of 15",
+    "rating": 4.7,
+    "review_count": 35989,
+    "affiliate_url": "https://www.amazon.com/dp/B0BL7316GD?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mgBpijzML._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.7 stars across 35k+ buyers.",
+    "featured_score": 30.2
+  },
+  {
+    "asin": "B0DCZ9R59H",
+    "rank": 9,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Karaoke Machine for Kids Adults,Bluetooth Speaker 2 Wireless Microphones | Bluetooth 5. 3, 360° Stereo Sound, LED Lights, 5 Voice Effects, PA System, USB/TF/AUX, Portable, Family Home Party Gifts",
+    "rating": 4.4,
+    "review_count": 1697,
+    "affiliate_url": "https://www.amazon.com/dp/B0DCZ9R59H?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/812yK2sDuVL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.4 stars across 1.7k+ reviews.",
+    "featured_score": 30.2
+  },
+  {
+    "asin": "B0HGNZ8JMY",
+    "rank": 18,
+    "category": "Patio, Lawn & Garden",
+    "source_list": "new_releases",
+    "title": "wanvzo Cordless Leaf Blower, Lightweight Handheld Blowers for Lawn Care | 990000 RPM with 2 x 21V Battery and Charger, Ergonomic Non-Slip Handle & 3-Nozzles for Yard, Patio, Leaves, Dust & Car Drying",
+    "rating": 4.6,
+    "review_count": 2185,
+    "affiliate_url": "https://www.amazon.com/dp/B0HGNZ8JMY?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81o8+ZUUVyL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Compact 100W GaN charging block that powers laptops and phones from one wall outlet.",
+    "featured_score": 30.1
   },
   {
     "asin": "B0H8F284TX",
@@ -1631,6 +3313,7 @@
     "is_impulse_pick": true,
     "price_tier": "everyday",
     "vibes": [
+      "wfh_desk",
       "outdoors_fitness",
       "pet_parent"
     ],
@@ -1701,6 +3384,47 @@
     "featured_score": 29.0
   },
   {
+    "asin": "B0HJ6F7L6T",
+    "rank": 9,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "The Legend of Zelda™: Ocarina of Time | Foil covers are no longer available.",
+    "rating": 4.7,
+    "review_count": 1923,
+    "affiliate_url": "https://www.amazon.com/dp/B0HJ6F7L6T?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91-ftpg+JvL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.7 stars across 1.9k+ player reviews.",
+    "featured_score": 28.5
+  },
+  {
+    "asin": "B0GK74W9YM",
+    "rank": 13,
+    "category": "Books",
+    "source_list": "bestsellers",
+    "title": "Today We Are Cooking . . .: Recipes That Teach You to Think Like a Chef",
+    "rating": 4.9,
+    "review_count": 328,
+    "affiliate_url": "https://www.amazon.com/dp/B0GK74W9YM?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81gvOkAIGoL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.9 stars across 328+ reader ratings.",
+    "featured_score": 28.5
+  },
+  {
     "asin": "B01LR5SM74",
     "rank": 13,
     "category": "Sports & Outdoors",
@@ -1719,6 +3443,28 @@
     ],
     "why_recommended": "Space-saving home strength staple with durable rubber coating (14k+ reviews at 4.7 stars).",
     "featured_score": 28.4
+  },
+  {
+    "asin": "B0FB8QB54F",
+    "rank": 13,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Anker 100W Max USB C Charger, 3-Port GaN Phone Charger with Smart Display | Ultra-Compact Fast Laptop Charger with Touch Control for iPhone 18 Pro/17 ,iPad,MacBook Pro/Air(Include Cable,Non-Battery)",
+    "rating": 4.7,
+    "review_count": 1603,
+    "affiliate_url": "https://www.amazon.com/dp/B0FB8QB54F?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vOwOXaTFL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "Dependable A16 tablet speed for reading, streaming, and travel, proven by 1.6k+ ratings at 4.7 stars.",
+    "featured_score": 28.3
   },
   {
     "asin": "B0BVXQQNBB",
@@ -1761,6 +3507,50 @@
     ],
     "why_recommended": "Parent-approved essential rated 4.7 stars across 46k+ family reviews.",
     "featured_score": 28.1
+  },
+  {
+    "asin": "B0076OW80S",
+    "rank": 11,
+    "category": "Appliances",
+    "source_list": "bestsellers",
+    "title": "AprilAire 35 Water Panel Humidifier Filter Replacement for AprilAire Whole-House Humidifier Models 300, 350, 360, 560, 560A, 568, 600, 600A, 600M, 700, 700A, 700M, 760, 760A, 768 (Pack of 2)",
+    "rating": 4.8,
+    "review_count": 28113,
+    "affiliate_url": "https://www.amazon.com/dp/B0076OW80S?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71cPiUjMzNL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Quiet winter comfort pick rated 4.8 stars across 28k+ home reviews.",
+    "featured_score": 27.6
+  },
+  {
+    "asin": "B0FL9GK819",
+    "rank": 6,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Bloom Nutrition Zero Sugar Energy Drink, Apple Crisp, 12oz 12pk | 180mg natural caffeine with prebiotics, green tea extract & lychee for energy, focus and feel-good refreshment.",
+    "rating": 4.8,
+    "review_count": 2692,
+    "affiliate_url": "https://www.amazon.com/dp/B0FL9GK819?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81RuHKhpxcL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.8 stars across 2.7k+ buyers.",
+    "featured_score": 27.5
   },
   {
     "asin": "B0BFP4VZCP",
@@ -1824,6 +3614,46 @@
     "featured_score": 27.1
   },
   {
+    "asin": "B0HG3RVZLW",
+    "rank": 19,
+    "category": "Toys & Games",
+    "source_list": "new_releases",
+    "title": "Pokémon TCG: Mega Evolution—Delta Reign Booster Bundle",
+    "rating": 4.7,
+    "review_count": 311,
+    "affiliate_url": "https://www.amazon.com/dp/B0HG3RVZLW?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81junkzzqfL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.7 stars across 311+ family reviews.",
+    "featured_score": 27.0
+  },
+  {
+    "asin": "B00AMPJAOK",
+    "rank": 27,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Bushnell PowerView 10x50 Porro Prism Instafocus Binoculars Realtree AP Camo | InstaFocus System for Fast Focusing, BK-7 Multi-Coated Optics, Ideal for Hunting, Birding, Hiking & Outdoor Adventures",
+    "rating": 4.6,
+    "review_count": 2723,
+    "affiliate_url": "https://www.amazon.com/dp/B00AMPJAOK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qGLW3FIvL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.6 stars across 2.7k+ reviews.",
+    "featured_score": 27.0
+  },
+  {
     "asin": "B0HPJWBVFC",
     "rank": 28,
     "category": "Kitchen & Dining",
@@ -1864,6 +3694,27 @@
     "featured_score": 26.8
   },
   {
+    "asin": "0385550545",
+    "rank": 14,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "The French Illusion: A Novel (The French Illusion Series)",
+    "rating": 4.4,
+    "review_count": 25376,
+    "affiliate_url": "https://www.amazon.com/dp/0385550545?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81EdVH8xJXL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.4 stars across 25k+ reader ratings.",
+    "featured_score": 26.4
+  },
+  {
     "asin": "B0C1NM42PN",
     "rank": 13,
     "category": "Home & Kitchen",
@@ -1883,6 +3734,27 @@
     ],
     "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (30k+ reviews at 4.6 stars).",
     "featured_score": 26.3
+  },
+  {
+    "asin": "B079M8FPTW",
+    "rank": 11,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids Ideal for Lunch Meal Prep & Leftovers Set of 5 (3.2 Cup)",
+    "rating": 4.7,
+    "review_count": 19047,
+    "affiliate_url": "https://www.amazon.com/dp/B079M8FPTW?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Ap89R-ajL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.7 stars across 19k+ home cooks.",
+    "featured_score": 26.2
   },
   {
     "asin": "B0D8MFM6BK",
@@ -1948,26 +3820,6 @@
     "featured_score": 26.1
   },
   {
-    "asin": "B0H9Z71PJK",
-    "rank": 14,
-    "category": "Sports & Outdoors",
-    "source_list": "bestsellers",
-    "title": "NBA 2K27 - PlayStation 5",
-    "rating": 4.8,
-    "review_count": 227,
-    "affiliate_url": "https://www.amazon.com/dp/B0H9Z71PJK?tag=hvd20xx-20",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81uApUmA8RL._AC_UL900_SR900,600_.jpg",
-    "is_holiday_pick": false,
-    "is_high_ticket": false,
-    "is_impulse_pick": true,
-    "price_tier": "everyday",
-    "vibes": [
-      "outdoors_fitness"
-    ],
-    "why_recommended": "Durable active gear trusted by 227+ buyers at 4.8 stars.",
-    "featured_score": 26.0
-  },
-  {
     "asin": "B0H9RSNF6Z",
     "rank": 29,
     "category": "Electronics",
@@ -1986,6 +3838,47 @@
     ],
     "why_recommended": "Clear wireless audio for workouts, calls, and commutes without sacrificing comfort (4.6 stars).",
     "featured_score": 26.0
+  },
+  {
+    "asin": "B0DL7Y9NC1",
+    "rank": 14,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Nex Playground 12-Month Play Pass - [Digital Code]",
+    "rating": 4.8,
+    "review_count": 1464,
+    "affiliate_url": "https://www.amazon.com/dp/B0DL7Y9NC1?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kgUMvdvaL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Turns any living room TV into active indoor family play without controllers (1.5k+ reviews).",
+    "featured_score": 25.9
+  },
+  {
+    "asin": "B0DN68265V",
+    "rank": 14,
+    "category": "Appliances",
+    "source_list": "bestsellers",
+    "title": "Crystala Filters XWFE (Built-in CHIP) Refrigerator Water Filter 1-Pack | Replacement for GE XWFE, XWF Refrigerator Water Filter NSF/ANSI 42 Certification",
+    "rating": 4.5,
+    "review_count": 5145,
+    "affiliate_url": "https://www.amazon.com/dp/B0DN68265V?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/614tgggMMaL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee",
+      "pet_parent"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (5.1k+ reviews at 4.5 stars).",
+    "featured_score": 25.2
   },
   {
     "asin": "B0H47VTYN4",
@@ -2036,6 +3929,89 @@
     "featured_score": 25.0
   },
   {
+    "asin": "B0DXMZWPN3",
+    "rank": 15,
+    "category": "Appliances",
+    "source_list": "bestsellers",
+    "title": "GLACIER FRESH XWFE (Built-in CHIP) Refrigerator Water Filter Pack of 1 | Replacement for GE XWFE, XWF Refrigerator Water Filter NSF/ANSI 42 Certification",
+    "rating": 4.4,
+    "review_count": 4663,
+    "affiliate_url": "https://www.amazon.com/dp/B0DXMZWPN3?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51qZ2NfcJUL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee",
+      "pet_parent"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (4.7k+ reviews at 4.4 stars).",
+    "featured_score": 24.7
+  },
+  {
+    "asin": "B07H9LHMR2",
+    "rank": 13,
+    "category": "Appliances",
+    "source_list": "bestsellers",
+    "title": "Waterdrop ADQ747935 Refrigerator Water Filter and Air Filter, 3 Combo | Replacement for LG® LT1000PC, LT1000P®/PCS ThinQ®, LFXS26973S, LMXS28626S, LMWS27626S, LFXS28596S, ADQ74793501 and LT120F®",
+    "rating": 4.6,
+    "review_count": 16800,
+    "affiliate_url": "https://www.amazon.com/dp/B07H9LHMR2?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/714re5p+oIL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Simple home air-quality upkeep in multipacks trusted by 16k+ homeowners (4.6 stars).",
+    "featured_score": 24.5
+  },
+  {
+    "asin": "B0C74GYW3J",
+    "rank": 23,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "FIFINE AmpliGame AM8T XLR/USB Gaming Microphone Set, Dynamic PC Mic | Streaming RGB Mic Kit with Boom Arm Stand, Mute Button, Headphones Jack, for Podcasting Recording Vocal Voice-Over",
+    "rating": 4.5,
+    "review_count": 6231,
+    "affiliate_url": "https://www.amazon.com/dp/B0C74GYW3J?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61-0YoCB2LL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.5 stars across 6.2k+ reviews.",
+    "featured_score": 24.5
+  },
+  {
+    "asin": "B0H2K3RD7C",
+    "rank": 11,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "EA Sports Madden NFL 27 - Standard Edition PS5 |Disc I VideoGame",
+    "rating": 4.7,
+    "review_count": 303,
+    "affiliate_url": "https://www.amazon.com/dp/B0H2K3RD7C?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61i4mpAfgRL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.7 stars across 303+ player reviews.",
+    "featured_score": 24.4
+  },
+  {
     "asin": "B0H8PBZMW8",
     "rank": 27,
     "category": "Sports & Outdoors",
@@ -2055,6 +4031,109 @@
     ],
     "why_recommended": "Lightweight cold-weather layering with nine heated zones for errands, sidelines, and outdoor work.",
     "featured_score": 24.4
+  },
+  {
+    "asin": "B09NKZFTXS",
+    "rank": 14,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "Geedel Rotary Cheese Grater Hand Crank, Cheese Shredder Vegetable Slicer | 3 Blades, 430 Stainless Steel, 12x Fast Cutting, Strong Suction Base, No BPA, Dishwasher Safe, for Cheese, Veggie, Nut",
+    "rating": 4.6,
+    "review_count": 40009,
+    "affiliate_url": "https://www.amazon.com/dp/B09NKZFTXS?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71IJrbjPnUL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Simple mechanical kitchen upgrade that saves prep time and cleans up quickly (40k+ reviews).",
+    "featured_score": 24.2
+  },
+  {
+    "asin": "B07GF4JCDY",
+    "rank": 22,
+    "category": "Camera & Photo",
+    "source_list": "bestsellers",
+    "title": "Adorrgon 12x42 High Powered Binoculars for Adults, Phone Adapter and Tripod | BAK4 Prism, FMC Optics, Waterproof, 367ft Wide View, 18.5mm Eyepieces for Bird Watching Cruise Travel Wildlife Viewing Sports",
+    "rating": 4.5,
+    "review_count": 22304,
+    "affiliate_url": "https://www.amazon.com/dp/B07GF4JCDY?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71IkmI51xdL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Sharp creator and travel gear rated 4.5 stars across 22k+ reviews.",
+    "featured_score": 24.1
+  },
+  {
+    "asin": "B0HB4BBFWL",
+    "rank": 24,
+    "category": "Pet Supplies",
+    "source_list": "new_releases",
+    "title": "Heated Cat House for Outside, Insulated Large Elevated Waterproof Feral Cat Shelter with Heated Pad, Safe Escape Door All-Round Insulated Cotton and Aluminum Foil Cat Shelter for Winter",
+    "rating": 4.5,
+    "review_count": 243,
+    "affiliate_url": "https://www.amazon.com/dp/B0HB4BBFWL?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lnJHOEV-L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pet-parent staple with 4.5 stars across 243+ repeat buyers.",
+    "featured_score": 24.1
+  },
+  {
+    "asin": "B01DDIRDZA",
+    "rank": 12,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Core Power Fairlife Elite 42g High Protein Milk Shakes For kosher diet, Ready to Drink for Workout Recovery, Chocolate, 14 Fl Oz (Pack of 12), Liquid, Bottle",
+    "rating": 4.6,
+    "review_count": 25540,
+    "affiliate_url": "https://www.amazon.com/dp/B01DDIRDZA?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71UfF+cjy8L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.6 stars across 25k+ buyers.",
+    "featured_score": 24.0
+  },
+  {
+    "asin": "B0F66KLYVH",
+    "rank": 12,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Donkey Kong Bananza (Nintendo Switch 2)",
+    "rating": 4.8,
+    "review_count": 2623,
+    "affiliate_url": "https://www.amazon.com/dp/B0F66KLYVH?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91Zq0HAtL4L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.8 stars across 2.6k+ player reviews.",
+    "featured_score": 24.0
   },
   {
     "asin": "B0CTWHSSM8",
@@ -2077,6 +4156,26 @@
     "featured_score": 24.0
   },
   {
+    "asin": "B0C7QVVMD9",
+    "rank": 22,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "HOPWELL Steel Tongue Drum - 13 Inches 15 Notes Tongue Drum - Hand Pan Drum with Music Book, Handpan Drums Mallets and Carry Bag, D Major (Navy Blue)",
+    "rating": 4.6,
+    "review_count": 2624,
+    "affiliate_url": "https://www.amazon.com/dp/B0C7QVVMD9?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81qIV7pNSxL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.6 stars across 2.6k+ reviews.",
+    "featured_score": 24.0
+  },
+  {
     "asin": "B0F1H7DYTP",
     "rank": 14,
     "category": "Patio, Lawn & Garden",
@@ -2091,6 +4190,7 @@
     "is_impulse_pick": true,
     "price_tier": "everyday",
     "vibes": [
+      "wfh_desk",
       "outdoors_fitness",
       "pet_parent"
     ],
@@ -2159,6 +4259,68 @@
     ],
     "why_recommended": "Road-ready gear rated 4.5 stars across 107k+ traveler reviews.",
     "featured_score": 23.6
+  },
+  {
+    "asin": "B07MJL8NXR",
+    "rank": 11,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Premier Protein 30g High Protein Shake, Chocolate, 12 Pack | 160 Calories, 24 Vitamins & Minerals, No Added Sugar, Supports Muscle Health, Gluten-Free, 11.5 oz",
+    "rating": 4.6,
+    "review_count": 62329,
+    "affiliate_url": "https://www.amazon.com/dp/B07MJL8NXR?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Y8GT3GYvL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.6 stars across 62k+ buyers.",
+    "featured_score": 23.5
+  },
+  {
+    "asin": "B01N6ZJH96",
+    "rank": 15,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "OneOdio Wired DJ Hi-Res Over-Ear Headphones for PC, Keyboard Guitar - Black | headphone with 50mm drivers, dual 3.5mm and 6.35mm jacks for studio monitoring, recording, podcasting, mixing and DJ use.",
+    "rating": 4.4,
+    "review_count": 78067,
+    "affiliate_url": "https://www.amazon.com/dp/B01N6ZJH96?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810x8VKZbyL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.4 stars across 78k+ reviews.",
+    "featured_score": 23.4
+  },
+  {
+    "asin": "B0HJBHCSHY",
+    "rank": 19,
+    "category": "Phone & Mobile Gear",
+    "source_list": "new_releases",
+    "title": "Apple iPhone 18 Pro Max TechWoven Case with MagSafe – Black ​​​​​​​ | Lightweight Phone Case, Wireless Charging Compatible",
+    "rating": 4.5,
+    "review_count": 1331,
+    "affiliate_url": "https://www.amazon.com/dp/B0HJBHCSHY?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81X9NUcQi0L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Everyday mobile carry essential backed by 1.3k+ ratings at 4.5 stars.",
+    "featured_score": 23.4
   },
   {
     "asin": "B002JAKRAM",
@@ -2302,6 +4464,26 @@
     "featured_score": 22.2
   },
   {
+    "asin": "B0HJ7MGWSZ",
+    "rank": 20,
+    "category": "Electronics",
+    "source_list": "new_releases",
+    "title": "Fhumsh Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Rose Gold）",
+    "rating": 4.5,
+    "review_count": 1317,
+    "affiliate_url": "https://www.amazon.com/dp/B0HJ7MGWSZ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Ep1QDS51L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Well-reviewed tech essential holding 4.5 stars across 1.3k+ ratings (top 20 in its category).",
+    "featured_score": 22.0
+  },
+  {
     "asin": "B006W6YHYQ",
     "rank": 21,
     "category": "Pet Supplies",
@@ -2344,6 +4526,47 @@
     "featured_score": 21.5
   },
   {
+    "asin": "B0H97PYJQZ",
+    "rank": 27,
+    "category": "Automotive & Travel",
+    "source_list": "new_releases",
+    "title": "AUXITO H11 LED Bulb 6500K White 84,000LM Mini Size Plug and Play,2PCS | 1000% Brightness, IP68 Waterproof for Snow & Rain, 360° Shadow-Free Beam, CANbus Error-Free, OEM Fit Non-Polarity",
+    "rating": 4.5,
+    "review_count": 643,
+    "affiliate_url": "https://www.amazon.com/dp/B0H97PYJQZ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/715pE+Qih3L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.5 stars across 643+ traveler reviews.",
+    "featured_score": 21.5
+  },
+  {
+    "asin": "1668032147",
+    "rank": 19,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "Protocols: An Operating Manual for the Human Body",
+    "rating": 4.6,
+    "review_count": 935,
+    "affiliate_url": "https://www.amazon.com/dp/1668032147?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61-XSfSVAEL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (935+ reviews at 4.6 stars).",
+    "featured_score": 21.4
+  },
+  {
     "asin": "B0CLBV6X5Q",
     "rank": 17,
     "category": "Baby Products",
@@ -2366,6 +4589,47 @@
     "featured_score": 21.3
   },
   {
+    "asin": "B0GVPG93SH",
+    "rank": 17,
+    "category": "Sports & Outdoors",
+    "source_list": "bestsellers",
+    "title": "Frost Buddy Bottle Buddy 24 oz Insulated Water Bottle (Baseball Drip) | Straw & Chug Lid, Leak-Proof, Stainless Steel, Ice Cold 24+ Hours, Carry Handle, Fits Cup Holders, for Sports, School & Gym",
+    "rating": 4.5,
+    "review_count": 2249,
+    "affiliate_url": "https://www.amazon.com/dp/B0GVPG93SH?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61mQnKzP+NL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Durable active gear trusted by 2.2k+ buyers at 4.5 stars.",
+    "featured_score": 21.2
+  },
+  {
+    "asin": "B0D9RPX853",
+    "rank": 21,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "Trendy Queen Women's Oversized Cable Knit Sweaters 2026 Fall Outfits | Quiet Luxury Style, Chunky Knit Texture, Winter Holiday Outfit, Easy Layering Piece, Fall Fashion Staple",
+    "rating": 4.4,
+    "review_count": 4060,
+    "affiliate_url": "https://www.amazon.com/dp/B0D9RPX853?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71l9N09tGUL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 4.1k+ buyer reviews at 4.4 stars.",
+    "featured_score": 21.2
+  },
+  {
     "asin": "B09GM8JZM9",
     "rank": 27,
     "category": "Baby Products",
@@ -2385,6 +4649,92 @@
     ],
     "why_recommended": "Parent-approved essential rated 4.5 stars across 19k+ family reviews.",
     "featured_score": 21.1
+  },
+  {
+    "asin": "B0H9Z71PJK",
+    "rank": 13,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "NBA 2K27 - PlayStation 5",
+    "rating": 4.8,
+    "review_count": 227,
+    "affiliate_url": "https://www.amazon.com/dp/B0H9Z71PJK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81uApUmA8RL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.8 stars across 227+ player reviews.",
+    "featured_score": 21.0
+  },
+  {
+    "asin": "1538784726",
+    "rank": 20,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "In the Shadow of Eight: Surviving the Reality of My Childhood",
+    "rating": 4.8,
+    "review_count": 9307,
+    "affiliate_url": "https://www.amazon.com/dp/1538784726?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/A1eVP2tulKL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.8 stars across 9.3k+ reader ratings.",
+    "featured_score": 20.9
+  },
+  {
+    "asin": "B0HC429YGR",
+    "rank": 17,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "YETI Rambler 16 oz Travel Bottle - Stainless Steel, Riverhead Green | Double-Wall Vacuum Insulated, LeakProof Commuter Cap, Spill Proof, BPA-Free, Dishwasher Safe, Hot & Cold, Portable Tumbler",
+    "rating": 4.6,
+    "review_count": 3141,
+    "affiliate_url": "https://www.amazon.com/dp/B0HC429YGR?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71XNiCnuRhL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 3.1k+ ratings at 4.6 stars.",
+    "featured_score": 20.7
+  },
+  {
+    "asin": "B0HHJRXMFL",
+    "rank": 21,
+    "category": "Fashion & Accessories",
+    "source_list": "new_releases",
+    "title": "Dokotoo Womens Sweaters Long Sleeve Scalloped Trim Loose Fit Fall Outfits | Cropped Sweater,Business Casual Outfits,Winter Sweaters,Fall Clothing,Soft Comfy,Trendy,Knitted Tops,Womens Fall Fashion",
+    "rating": 4.6,
+    "review_count": 228,
+    "affiliate_url": "https://www.amazon.com/dp/B0HHJRXMFL?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81h7r5HDjjL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 228+ buyer reviews at 4.6 stars.",
+    "featured_score": 20.6
   },
   {
     "asin": "B00AU56C5W",
@@ -2428,6 +4778,47 @@
     "featured_score": 20.3
   },
   {
+    "asin": "B00MRJ8LSU",
+    "rank": 21,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Otamatone Japanese Electronic Synthesizer Musical Instrument Toy - Black | Portable Music Synthesizer from Japan by Maywa Denki Studio Award Winning Educational Fun Gift for Children, Teens & Adults",
+    "rating": 4.4,
+    "review_count": 19648,
+    "affiliate_url": "https://www.amazon.com/dp/B00MRJ8LSU?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Ow+JJe1YL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "pet_parent"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.4 stars across 19k+ reviews.",
+    "featured_score": 20.2
+  },
+  {
+    "asin": "B0FH6YL3XC",
+    "rank": 18,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+    "rating": 4.5,
+    "review_count": 3871,
+    "affiliate_url": "https://www.amazon.com/dp/B0FH6YL3XC?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91xky+JYmZL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.5 stars across 3.9k+ home cooks.",
+    "featured_score": 20.1
+  },
+  {
     "asin": "B096LQZ99N",
     "rank": 19,
     "category": "Kitchen & Dining",
@@ -2446,6 +4837,66 @@
     ],
     "why_recommended": "Simple mechanical kitchen upgrade that saves prep time and cleans up quickly (33k+ reviews).",
     "featured_score": 20.1
+  },
+  {
+    "asin": "B07LD2NV9X",
+    "rank": 18,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Core Power Fairlife 26g Protein Milk Shakes, Liquid Ready To Drink for Workout Recovery, Chocolate, 14 Fl Oz Bottle (Pack of 12)",
+    "rating": 4.7,
+    "review_count": 25655,
+    "affiliate_url": "https://www.amazon.com/dp/B07LD2NV9X?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71OUa98UdjL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.7 stars across 25k+ buyers.",
+    "featured_score": 20.0
+  },
+  {
+    "asin": "B0GC2Y9W3C",
+    "rank": 23,
+    "category": "Toys & Games",
+    "source_list": "new_releases",
+    "title": "Mattel KPop Demon Hunters Rumi & Jinu Final Battle Action Figure Set, Sword | Bipa Instrument, HUNTR/X Stick, Saja Boys Stick & Swappable Hands & Faces",
+    "rating": 4.6,
+    "review_count": 486,
+    "affiliate_url": "https://www.amazon.com/dp/B0GC2Y9W3C?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/8108Tf27QHL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.6 stars across 486+ family reviews.",
+    "featured_score": 20.0
+  },
+  {
+    "asin": "B0FNQKK1C1",
+    "rank": 16,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Super Mario Galaxy™ + Super Mario Galaxy™ 2",
+    "rating": 4.8,
+    "review_count": 2185,
+    "affiliate_url": "https://www.amazon.com/dp/B0FNQKK1C1?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81FM3ucfjSL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.8 stars across 2.2k+ player reviews.",
+    "featured_score": 19.9
   },
   {
     "asin": "B0G2SZQS1C",
@@ -2468,6 +4919,27 @@
     "featured_score": 19.9
   },
   {
+    "asin": "B0HJYH42SV",
+    "rank": 19,
+    "category": "Baby Products",
+    "source_list": "new_releases",
+    "title": "Dachshund Weiner Dog Lamp Funny Gifts, Touch Control+Silicone Random Stuff | 3 Dimming+Timer+Recharge Cute Dachshund Night Light, Unique Cool Weird Stuff, White Elephant Gifts for Women/Men/Teens/Kids",
+    "rating": 4.6,
+    "review_count": 2026,
+    "affiliate_url": "https://www.amazon.com/dp/B0HJYH42SV?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61hsUbvxdCL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids",
+      "pet_parent"
+    ],
+    "why_recommended": "Parent-approved essential rated 4.6 stars across 2.0k+ family reviews.",
+    "featured_score": 19.8
+  },
+  {
     "asin": "B0FXYGBMGH",
     "rank": 19,
     "category": "Baby Products",
@@ -2486,6 +4958,26 @@
     ],
     "why_recommended": "Parent-trusted daily baby essential with 1.2k+ reviews at 4.5 stars.",
     "featured_score": 19.5
+  },
+  {
+    "asin": "B0DF1L929C",
+    "rank": 14,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "GHOST Energy Drink, Zero Sugars, 12-Pack, Welch's Grape, 16oz | Energy & Focus Pre Workout Drink, No Artificial Colors, Gluten-Free, Vegan - 200MG Natural Caffeine, L-Carnitine, Taurine",
+    "rating": 4.5,
+    "review_count": 15431,
+    "affiliate_url": "https://www.amazon.com/dp/B0DF1L929C?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81U-Do4QV-L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.5 stars across 15k+ buyers.",
+    "featured_score": 19.4
   },
   {
     "asin": "B072DTFZHL",
@@ -2529,6 +5021,94 @@
     "featured_score": 19.3
   },
   {
+    "asin": "B0DR9PMK1W",
+    "rank": 20,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | Twist On Lid and Flip Up Straw | Leak Resistant Water Bottle | Insulated Stainless Steel | BPA-Free",
+    "rating": 4.7,
+    "review_count": 76368,
+    "affiliate_url": "https://www.amazon.com/dp/B0DR9PMK1W?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bsoRCHpDL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 76k+ ratings at 4.7 stars.",
+    "featured_score": 18.9
+  },
+  {
+    "asin": "B0CKMDQNGN",
+    "rank": 26,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "adidas Men's Daily 4.0 Sneakers | Casual Shoes, Skateboarding Shoes, Low-Cut, Regular Fit, Lace-Up, For Skateboarding and Everyday Wear",
+    "rating": 4.6,
+    "review_count": 8886,
+    "affiliate_url": "https://www.amazon.com/dp/B0CKMDQNGN?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VzzGPTaBL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 8.9k+ buyer reviews at 4.6 stars.",
+    "featured_score": 18.9
+  },
+  {
+    "asin": "B0874M3KW4",
+    "rank": 18,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "Anker Laptop Docking Station Dual Monitor, 8-in-1 USB C Hub with 4K HDMI | Dual HDMI USB C Dock, 1Gbps Ethernet, 85W Max PD, SD/TF Card Reader, for USB C Laptops, XPS and More (Charger Not Included)",
+    "rating": 4.5,
+    "review_count": 35362,
+    "affiliate_url": "https://www.amazon.com/dp/B0874M3KW4?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71S-NPBF-qL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "Compact 100W GaN charging block that powers laptops and phones from one wall outlet.",
+    "featured_score": 18.7
+  },
+  {
+    "asin": "B0DBHTZQF1",
+    "rank": 29,
+    "category": "Books",
+    "source_list": "bestsellers",
+    "title": "A Navy Seal's Bug-In Guide: How to Turn Your House Into the Safest Place on Earth",
+    "rating": 4.7,
+    "review_count": 5133,
+    "affiliate_url": "https://www.amazon.com/dp/B0DBHTZQF1?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81nCcDov6EL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.7 stars across 5.1k+ reader ratings.",
+    "featured_score": 18.7
+  },
+  {
     "asin": "B0DJMP6T3N",
     "rank": 28,
     "category": "Home & Kitchen",
@@ -2551,6 +5131,27 @@
     "featured_score": 18.4
   },
   {
+    "asin": "B0H69RS6GR",
+    "rank": 23,
+    "category": "Patio, Lawn & Garden",
+    "source_list": "new_releases",
+    "title": "Rodent Away Repellent Indoor & Outdoor, Mouse Repellent Pouches - 16 Packs | Rodent Repellent Indoor, Keep Mice Away, Rat Repellent for House, Mouse Deterrent Outdoor, Mice Repellent Indoor",
+    "rating": 4.8,
+    "review_count": 651,
+    "affiliate_url": "https://www.amazon.com/dp/B0H69RS6GR?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hecY78WXL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (651+ reviews at 4.8 stars).",
+    "featured_score": 18.2
+  },
+  {
     "asin": "B00UB441HS",
     "rank": 27,
     "category": "Appliances",
@@ -2570,6 +5171,86 @@
     ],
     "why_recommended": "Targeted home pest control that works reliably without guesswork (34k+ reviews at 4.6 stars).",
     "featured_score": 18.2
+  },
+  {
+    "asin": "B0DSQQ1P8D",
+    "rank": 29,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "PlayStation DualSense Edge Wireless Controller - Midnight Black",
+    "rating": 4.6,
+    "review_count": 8646,
+    "affiliate_url": "https://www.amazon.com/dp/B0DSQQ1P8D?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/516ZUBrUYEL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": true,
+    "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.6 stars across 8.6k+ player reviews.",
+    "featured_score": 18.1
+  },
+  {
+    "asin": "B0F66JNF9W",
+    "rank": 19,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Super Mario Party™ Jamboree - Nintendo Switch™ 2 Edition + Jamboree TV",
+    "rating": 4.8,
+    "review_count": 469,
+    "affiliate_url": "https://www.amazon.com/dp/B0F66JNF9W?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91St4Iv4rRL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.8 stars across 469+ player reviews.",
+    "featured_score": 18.0
+  },
+  {
+    "asin": "B000OR2RNM",
+    "rank": 20,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "D'Addario EJ16-3D Phosphor Bronze Acoustic Guitar Strings 12-53, 3 Sets | Phosphor bronze acoustic guitar strings offer warm, bright, balanced tone, reliable intonation, durable feel and playability.",
+    "rating": 4.7,
+    "review_count": 38912,
+    "affiliate_url": "https://www.amazon.com/dp/B000OR2RNM?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81dS6RLrIGL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.7 stars across 38k+ reviews.",
+    "featured_score": 18.0
+  },
+  {
+    "asin": "B0H5HSCGC3",
+    "rank": 21,
+    "category": "Appliances",
+    "source_list": "new_releases",
+    "title": "MOFINO 316 Stainless Steel Stove Counter Gap Cover for Kitchen,23.2\",Silver | 2 Pack Stove Gap Filler,Gap Covers Between Stove and Counter,Heat Resistant and Easy to Clean,Stove Gap Guards Range Trim Kit",
+    "rating": 4.6,
+    "review_count": 809,
+    "affiliate_url": "https://www.amazon.com/dp/B0H5HSCGC3?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61mZ6WKU1FL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Everyday appliance workhorse earning 4.6 stars from 809+ households.",
+    "featured_score": 18.0
   },
   {
     "asin": "B0B7QDMZLN",
@@ -2612,6 +5293,46 @@
     "featured_score": 17.7
   },
   {
+    "asin": "B0HLKMK8HR",
+    "rank": 21,
+    "category": "Pet Supplies",
+    "source_list": "new_releases",
+    "title": "Interactive Dog Ball Toy[Newly Upgraded], 3 Modes, Sound & Vibration, USB-C | Durable E-TPU, Colorful LED Lights, Sound & Vibration, 50-Min USB-C Charging, Up to 3.5h Playtime, IP7 Water Resistance",
+    "rating": 4.7,
+    "review_count": 1424,
+    "affiliate_url": "https://www.amazon.com/dp/B0HLKMK8HR?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Jfu5XGz4L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (1.4k+ reviews at 4.7 stars).",
+    "featured_score": 17.7
+  },
+  {
+    "asin": "B0GFQ25QWY",
+    "rank": 22,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Nintendo Joy-Con™ 2 (L)/(R) Light Purple/Light Green",
+    "rating": 4.8,
+    "review_count": 1927,
+    "affiliate_url": "https://www.amazon.com/dp/B0GFQ25QWY?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61SMWgm7XZL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.8 stars across 1.9k+ player reviews.",
+    "featured_score": 17.5
+  },
+  {
     "asin": "B0HG8YBJ4W",
     "rank": 23,
     "category": "Kitchen & Dining",
@@ -2630,6 +5351,47 @@
     ],
     "why_recommended": "Locks out freezer burn for bulk meat and meal prep with a built-in cutter and bag storage.",
     "featured_score": 17.3
+  },
+  {
+    "asin": "1400356822",
+    "rank": 24,
+    "category": "Books",
+    "source_list": "bestsellers",
+    "title": "Contend: Standing Boldly for Biblical Truth While Winning the War Within",
+    "rating": 4.9,
+    "review_count": 1533,
+    "affiliate_url": "https://www.amazon.com/dp/1400356822?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810CStsu4NL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.9 stars across 1.5k+ reader ratings.",
+    "featured_score": 17.1
+  },
+  {
+    "asin": "B0H2K6W7P9",
+    "rank": 17,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "EA SPORTS College Football 27 - Standard Edition PS5 |Disc I VideoGame",
+    "rating": 4.6,
+    "review_count": 249,
+    "affiliate_url": "https://www.amazon.com/dp/B0H2K6W7P9?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ZGsxBczrL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Kid-tested favorite with 4.6 stars across 249+ parent and gift-giver reviews.",
+    "featured_score": 17.0
   },
   {
     "asin": "B01G5EA74I",
@@ -2675,6 +5437,27 @@
     "featured_score": 16.8
   },
   {
+    "asin": "1954118813",
+    "rank": 25,
+    "category": "Books",
+    "source_list": "bestsellers",
+    "title": "The Calamity Club: A Novel",
+    "rating": 4.7,
+    "review_count": 111142,
+    "affiliate_url": "https://www.amazon.com/dp/1954118813?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81ZoDJj1mfL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter"
+    ],
+    "why_recommended": "Highly recommended read holding 4.7 stars across 111k+ reader ratings.",
+    "featured_score": 16.7
+  },
+  {
     "asin": "B0G67239QQ",
     "rank": 25,
     "category": "Kitchen & Dining",
@@ -2700,6 +5483,46 @@
     "featured_score": 16.5
   },
   {
+    "asin": "B079WVVN9Y",
+    "rank": 21,
+    "category": "Appliances",
+    "source_list": "bestsellers",
+    "title": "Waterdrop WD-F45 Water Filter, Replacement for Samsung® DA97-17376B, 3 Pack | Replacement for Samsung® DA97-17376B, HAF-QIN/EXP, DA97-08006C, RF28R7201SR, RF28R7351SG Refrigerator Water Filter",
+    "rating": 4.7,
+    "review_count": 12410,
+    "affiliate_url": "https://www.amazon.com/dp/B079WVVN9Y?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71iVhaU88PL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (12k+ reviews at 4.7 stars).",
+    "featured_score": 16.4
+  },
+  {
+    "asin": "B091MJMKVK",
+    "rank": 21,
+    "category": "Sports & Outdoors",
+    "source_list": "bestsellers",
+    "title": "WILSON NBA DRV Series Outdoor Basketballs",
+    "rating": 4.6,
+    "review_count": 8482,
+    "affiliate_url": "https://www.amazon.com/dp/B091MJMKVK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81IdNqqKb8L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Durable active gear trusted by 8.5k+ buyers at 4.6 stars.",
+    "featured_score": 16.4
+  },
+  {
     "asin": "B07KP6X4YK",
     "rank": 24,
     "category": "Appliances",
@@ -2721,6 +5544,27 @@
     "featured_score": 16.3
   },
   {
+    "asin": "B07Q38FWFJ",
+    "rank": 24,
+    "category": "Music & Audio",
+    "source_list": "bestsellers",
+    "title": "Newlam Kalimba Thumb Piano 17 Keys, Musical Gift for Kids and Adults",
+    "rating": 4.8,
+    "review_count": 15606,
+    "affiliate_url": "https://www.amazon.com/dp/B07Q38FWFJ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71YrxkpiSrL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "family_kids"
+    ],
+    "why_recommended": "Dependable audio and studio gear earning 4.8 stars across 15k+ reviews.",
+    "featured_score": 16.2
+  },
+  {
     "asin": "B07P5K7DQP",
     "rank": 23,
     "category": "Health & Household",
@@ -2739,6 +5583,27 @@
       "cozy_winter"
     ],
     "why_recommended": "Clean daily calm and sleep supplement backed by 54k+ verified buyer reviews at 4.7 stars.",
+    "featured_score": 16.1
+  },
+  {
+    "asin": "0063577542",
+    "rank": 25,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "Partita: A Novel",
+    "rating": 4.4,
+    "review_count": 3584,
+    "affiliate_url": "https://www.amazon.com/dp/0063577542?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71NupnzhJKL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.4 stars across 3.6k+ reader ratings.",
     "featured_score": 16.1
   },
   {
@@ -2783,6 +5648,67 @@
     "featured_score": 15.9
   },
   {
+    "asin": "B08H8ZLKKK",
+    "rank": 24,
+    "category": "Computers & Accessories",
+    "source_list": "bestsellers",
+    "title": "TP-Link AX1800 WiFi 6 Router (Archer AX21 V5) | Dual Band Wireless Internet, Gigabit, Easy Mesh, Works with Alexa - A Certified for Humans Device",
+    "rating": 4.4,
+    "review_count": 25003,
+    "affiliate_url": "https://www.amazon.com/dp/B08H8ZLKKK?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51NPaIorJiL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Reliable desk and laptop upgrade holding 4.4 stars across 25k+ user reviews.",
+    "featured_score": 15.8
+  },
+  {
+    "asin": "B0B73XM8ZB",
+    "rank": 23,
+    "category": "Sports & Outdoors",
+    "source_list": "bestsellers",
+    "title": "HOTWAVE Push Up Board, Portable PushUp Board, Foldable 20 in 1 Push Up Bar | Multifunctional Pushup Handles for Floor, Professional Strength Training Equipment for Men and Women, Home Gym",
+    "rating": 4.5,
+    "review_count": 6259,
+    "affiliate_url": "https://www.amazon.com/dp/B0B73XM8ZB?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PEbWkLmoL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Durable active gear trusted by 6.3k+ buyers at 4.5 stars.",
+    "featured_score": 15.7
+  },
+  {
+    "asin": "B003OAJGJO",
+    "rank": 22,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings, Warm Setting, Removable Oval Stoneware",
+    "rating": 4.6,
+    "review_count": 63324,
+    "affiliate_url": "https://www.amazon.com/dp/B003OAJGJO?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71pKe7+88ZL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.6 stars across 63k+ home cooks.",
+    "featured_score": 15.2
+  },
+  {
     "asin": "B00730QW70",
     "rank": 25,
     "category": "Patio, Lawn & Garden",
@@ -2802,6 +5728,27 @@
     ],
     "why_recommended": "Targeted home pest control that works reliably without guesswork (65k+ reviews at 4.6 stars).",
     "featured_score": 15.2
+  },
+  {
+    "asin": "B0H8SSDVYJ",
+    "rank": 25,
+    "category": "Patio, Lawn & Garden",
+    "source_list": "new_releases",
+    "title": "7.9 FT Christmas Inflatables Outdoor Decorations, Penguin Family with LEDs | christmas blow ups, inflatable christmas decorations, christmas yard decorations, lighted penguins for outdoor holiday decor",
+    "rating": 4.6,
+    "review_count": 258,
+    "affiliate_url": "https://www.amazon.com/dp/B0H8SSDVYJ?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91L5taB8UbL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (258+ reviews at 4.6 stars).",
+    "featured_score": 15.0
   },
   {
     "asin": "B0045LLC7K",
@@ -2866,6 +5813,47 @@
     "featured_score": 14.2
   },
   {
+    "asin": "B0764HS4SL",
+    "rank": 24,
+    "category": "Kitchen & Dining",
+    "source_list": "bestsellers",
+    "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Container Onion & Food Cutter Dicer Spiralizer Dishwasher Safe Kitchen Gadgets & Essentials",
+    "rating": 4.5,
+    "review_count": 122828,
+    "affiliate_url": "https://www.amazon.com/dp/B0764HS4SL?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/710yC4VLzaL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.5 stars across 122k+ home cooks.",
+    "featured_score": 14.1
+  },
+  {
+    "asin": "1538752034",
+    "rank": 28,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "American Hagwon",
+    "rating": 4.5,
+    "review_count": 2859,
+    "affiliate_url": "https://www.amazon.com/dp/1538752034?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81wSvRVv48L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Highly recommended read holding 4.5 stars across 2.9k+ reader ratings.",
+    "featured_score": 14.0
+  },
+  {
     "asin": "B0CCQCSBY8",
     "rank": 29,
     "category": "Patio, Lawn & Garden",
@@ -2885,6 +5873,28 @@
     ],
     "why_recommended": "Outdoor staple holding 4.5 stars across 1.6k+ homeowner reviews.",
     "featured_score": 14.0
+  },
+  {
+    "asin": "B07NYQ6ML7",
+    "rank": 20,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Amazon Saver Dark Roast Coffee Pods 100 CT (Previously Happy Belly)",
+    "rating": 4.4,
+    "review_count": 18977,
+    "affiliate_url": "https://www.amazon.com/dp/B07NYQ6ML7?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71bNf+06MPL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "cozy_winter",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Pantry and morning routine favorite rated 4.4 stars across 18k+ buyers.",
+    "featured_score": 13.8
   },
   {
     "asin": "B0148W0WOE",
@@ -2972,6 +5982,46 @@
     "featured_score": 13.5
   },
   {
+    "asin": "B0GCFWPD4W",
+    "rank": 25,
+    "category": "Toys & Games",
+    "source_list": "new_releases",
+    "title": "MY MINI Mom & Baby Surprise (Nicky) By ZURU | mini pregnancy doll toy with newborn baby accessories, realistic nurturing play, collect all 3, play & display, kids gifts",
+    "rating": 4.6,
+    "review_count": 243,
+    "affiliate_url": "https://www.amazon.com/dp/B0GCFWPD4W?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91ZuPYX6RVL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.6 stars across 243+ family reviews.",
+    "featured_score": 13.5
+  },
+  {
+    "asin": "B0H37MKQ64",
+    "rank": 25,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Call of Duty: Modern Warfare 4 | Standard Edition | PlayStation 5",
+    "rating": 4.5,
+    "review_count": 205,
+    "affiliate_url": "https://www.amazon.com/dp/B0H37MKQ64?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71U6qjGU-VL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.5 stars across 205+ player reviews.",
+    "featured_score": 13.0
+  },
+  {
     "asin": "B00AHAWWO0",
     "rank": 27,
     "category": "Health & Household",
@@ -2992,25 +6042,67 @@
     "featured_score": 13.0
   },
   {
-    "asin": "B0H2K6W7P9",
-    "rank": 27,
-    "category": "Sports & Outdoors",
+    "asin": "B0F1FCDW19",
+    "rank": 28,
+    "category": "Computers & Accessories",
     "source_list": "bestsellers",
-    "title": "EA SPORTS College Football 27 - Standard Edition PS5 |Disc I VideoGame",
-    "rating": 4.6,
-    "review_count": 249,
-    "affiliate_url": "https://www.amazon.com/dp/B0H2K6W7P9?tag=hvd20xx-20",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ZGsxBczrL._AC_UL900_SR900,600_.jpg",
+    "title": "140W Charger for MacBook Pro 16 14 inch Mac Air 15 13 inch 2026 2025 2024 | 23 22 21 M1–M6【Original Quality】 Fast Charger Power Adapter & 6.6FT Type C to Magnetic 3 Cable LED Applicable 2021-26 (White)",
+    "rating": 4.5,
+    "review_count": 10062,
+    "affiliate_url": "https://www.amazon.com/dp/B0F1FCDW19?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71btn2lfKIL._AC_UL900_SR900,600_.jpg",
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
     "price_tier": "everyday",
     "vibes": [
-      "outdoors_fitness",
-      "family_kids"
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
     ],
-    "why_recommended": "Kid-tested favorite with 4.6 stars across 249+ parent and gift-giver reviews.",
+    "why_recommended": "Compact 100W GaN charging block that powers laptops and phones from one wall outlet.",
     "featured_score": 13.0
+  },
+  {
+    "asin": "0385550340",
+    "rank": 29,
+    "category": "Books",
+    "source_list": "new_releases",
+    "title": "The Pirate Queen: A Novel from the New York Times bestselling author of The Frozen River",
+    "rating": 4.5,
+    "review_count": 7360,
+    "affiliate_url": "https://www.amazon.com/dp/0385550340?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91bvzjq-EWL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "dont_need_anything"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (7.4k+ reviews at 4.5 stars).",
+    "featured_score": 12.3
+  },
+  {
+    "asin": "B00K5CVSLI",
+    "rank": 28,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "Nike Adult Everyday Cushioned Training Ankle Socks (6-Packs) | Mens Womens",
+    "rating": 4.7,
+    "review_count": 11449,
+    "affiliate_url": "https://www.amazon.com/dp/B00K5CVSLI?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61GtaIVyg0L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 11k+ buyer reviews at 4.7 stars.",
+    "featured_score": 12.1
   },
   {
     "asin": "B08SGH7NKX",
@@ -3055,6 +6147,66 @@
     ],
     "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (27k+ reviews at 4.7 stars).",
     "featured_score": 11.5
+  },
+  {
+    "asin": "B0BTY63SFY",
+    "rank": 26,
+    "category": "Appliances",
+    "source_list": "bestsellers",
+    "title": "77L Deviled Egg Containers with Lid, (Set of 2), Plastic Egg Holder for Refrigerator for 48 Eggs, Clear Storage Deviled Egg Carrier Tray, Fridge Stackable Countertop Portable Egg Dispenser",
+    "rating": 4.7,
+    "review_count": 1757,
+    "affiliate_url": "https://www.amazon.com/dp/B0BTY63SFY?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51eQYHD0G-L._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (1.8k+ reviews at 4.7 stars).",
+    "featured_score": 11.5
+  },
+  {
+    "asin": "B0H4LHKJJ4",
+    "rank": 28,
+    "category": "Patio, Lawn & Garden",
+    "source_list": "new_releases",
+    "title": "Folding Wagon Cart with Wheels, 220LBS Utility Heavy Duty Wagons Carts | Lightweight foldable wagon cart,Collapsible Wagon with 360° All-Terrain Wheels, Foldable Cart",
+    "rating": 4.6,
+    "review_count": 349,
+    "affiliate_url": "https://www.amazon.com/dp/B0H4LHKJJ4?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81aAworJumL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Outdoor staple holding 4.6 stars across 349+ homeowner reviews.",
+    "featured_score": 11.5
+  },
+  {
+    "asin": "B088899NY2",
+    "rank": 30,
+    "category": "Fashion & Accessories",
+    "source_list": "bestsellers",
+    "title": "Wrangler Men's Relaxed Fit Stretch Cargo Pant",
+    "rating": 4.5,
+    "review_count": 39482,
+    "affiliate_url": "https://www.amazon.com/dp/B088899NY2?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71VxpTK0JjL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Wardrobe staple backed by 39k+ buyer reviews at 4.5 stars.",
+    "featured_score": 11.3
   },
   {
     "asin": "B01AAH8CMA",
@@ -3141,5 +6293,108 @@
     ],
     "why_recommended": "Kid-tested favorite with 4.4 stars across 2.8k+ parent and gift-giver reviews.",
     "featured_score": 9.8
+  },
+  {
+    "asin": "B0F79Z9V31",
+    "rank": 24,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Star Wars Outlaws - Gold Edition, Nintendo Switch 2",
+    "rating": 4.6,
+    "review_count": 678,
+    "affiliate_url": "https://www.amazon.com/dp/B0F79Z9V31?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/817go+avyzL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.6 stars across 678+ player reviews.",
+    "featured_score": 9.3
+  },
+  {
+    "asin": "B0G59NQSPV",
+    "rank": 28,
+    "category": "Sports & Outdoors",
+    "source_list": "bestsellers",
+    "title": "Top Cup NFL Chicago Bears Aluminum Party Cups, 20oz, 20 Count | Made in the USA, Colder, Durable, Reusable, Recyclable, Top-Rack Dishwasher Safe (Up to 10x)",
+    "rating": 4.6,
+    "review_count": 1597,
+    "affiliate_url": "https://www.amazon.com/dp/B0G59NQSPV?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/811cR3ojeWL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Durable active gear trusted by 1.6k+ buyers at 4.6 stars.",
+    "featured_score": 9.1
+  },
+  {
+    "asin": "B0HF845JB1",
+    "rank": 29,
+    "category": "Baby Products",
+    "source_list": "new_releases",
+    "title": "Konssy 3 Pack Muslin Bassinet Sheets for Baby Girls Boys, 33\"x21\" | Fits Baby Delight, Dream on Me, ANGELBLISS, Maxi Cosi, 100% Cotton, Rectangle Bassinet Mattress Sheet(Blossom)",
+    "rating": 4.8,
+    "review_count": 920,
+    "affiliate_url": "https://www.amazon.com/dp/B0HF845JB1?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71jpC4JVggL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": true,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "family_kids"
+    ],
+    "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (920+ reviews at 4.8 stars).",
+    "featured_score": 8.9
+  },
+  {
+    "asin": "B01E6WOVX4",
+    "rank": 27,
+    "category": "Coffee & Pantry",
+    "source_list": "bestsellers",
+    "title": "Hint Flavored Water Zero Sugar 0 Calories - Best Sellers Variety (12 pack) | Crisp, refreshing water, fruit flavors. 0 calories, 0 sugar, 0 sweeteners. Hydration for wellness. Gluten-free, Kosher, Vegan",
+    "rating": 4.4,
+    "review_count": 34161,
+    "affiliate_url": "https://www.amazon.com/dp/B01E6WOVX4?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81BAPVQkLpL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (34k+ reviews at 4.4 stars).",
+    "featured_score": 6.4
+  },
+  {
+    "asin": "B07TFP7JFH",
+    "rank": 30,
+    "category": "Video Games",
+    "source_list": "bestsellers",
+    "title": "Xbox Game Pass Ultimate – 1 Month Membership – Xbox Series X|S, Xbox One, Windows, Cloud Gaming Devices [Digital Code]",
+    "rating": 4.6,
+    "review_count": 23748,
+    "affiliate_url": "https://www.amazon.com/dp/B07TFP7JFH?tag=hvd20xx-20",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81LH2WXUkxL._AC_UL900_SR900,600_.jpg",
+    "is_holiday_pick": false,
+    "is_high_ticket": false,
+    "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "family_kids"
+    ],
+    "why_recommended": "Crowd-pleasing gaming pick rated 4.6 stars across 23k+ player reviews.",
+    "featured_score": 3.3
   }
 ]
