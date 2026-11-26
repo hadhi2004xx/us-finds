@@ -12,6 +12,11 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Strong everyday fitness and sleep tracking backed by 4.7-star feedback across 579+ reviews.",
     "featured_score": 194.5
   },
   {
@@ -27,6 +32,12 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "Dependable A16 tablet speed for reading, streaming, and travel, proven by 30k+ ratings at 4.7 stars.",
     "featured_score": 163.7
   },
   {
@@ -42,6 +53,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Complete 14-piece forged kitchen block with a built-in sharpener and 2.7k+ strong reviews.",
     "featured_score": 138.0
   },
   {
@@ -57,6 +73,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "travel_edc"
+    ],
+    "why_recommended": "Glare-free reading with weeks of battery life, earning 4.5 stars across 365+ reader reviews.",
     "featured_score": 109.0
   },
   {
@@ -72,6 +95,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "All-day noise cancellation and travel comfort trusted by 502+ reviewers at 4.5 stars.",
     "featured_score": 106.6
   },
   {
@@ -87,6 +117,11 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Strong everyday fitness and sleep tracking backed by 4.7-star feedback across 5.2k+ reviews.",
     "featured_score": 89.0
   },
   {
@@ -102,6 +137,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Turns any living room TV into active indoor family play without controllers (5.5k+ reviews).",
     "featured_score": 88.7
   },
   {
@@ -117,6 +157,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "Pocket-sized active noise cancellation with smooth Apple pairing and 18k+ verified buyer ratings.",
     "featured_score": 85.1
   },
   {
@@ -132,6 +179,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "All-day noise cancellation and travel comfort trusted by 29k+ reviewers at 4.5 stars.",
     "featured_score": 83.2
   },
   {
@@ -147,6 +201,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "All-day noise cancellation and travel comfort trusted by 23k+ reviewers at 4.5 stars.",
     "featured_score": 77.0
   },
   {
@@ -162,6 +223,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "family_kids"
+    ],
+    "why_recommended": "Turns phone snapshots into real 4x6 prints at home, complete with paper and ink cartridges.",
     "featured_score": 70.4
   },
   {
@@ -177,6 +246,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "travel_edc"
+    ],
+    "why_recommended": "Glare-free reading with weeks of battery life, earning 4.6 stars across 24k+ reader reviews.",
     "featured_score": 70.0
   },
   {
@@ -192,6 +268,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "Pocket-sized active noise cancellation with smooth Apple pairing and 775+ verified buyer ratings.",
     "featured_score": 62.6
   },
   {
@@ -207,6 +290,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Clear 2K home check-ins and motion alerts with quick setup (4.6 stars from 664+ buyers).",
     "featured_score": 59.7
   },
   {
@@ -222,6 +310,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc"
+    ],
+    "why_recommended": "All-day noise cancellation and travel comfort trusted by 30k+ reviewers at 4.6 stars.",
     "featured_score": 59.0
   },
   {
@@ -237,6 +332,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc"
+    ],
+    "why_recommended": "Practical glovebox insurance for dead winter batteries, trusted by 130k+ drivers at 4.6 stars.",
     "featured_score": 50.7
   },
   {
@@ -252,6 +353,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Kid-tested favorite with 4.7 stars across 50k+ parent and gift-giver reviews.",
     "featured_score": 48.6
   },
   {
@@ -267,6 +373,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc"
+    ],
+    "why_recommended": "Practical glovebox insurance for dead winter batteries, trusted by 5.6k+ drivers at 4.4 stars.",
     "featured_score": 47.4
   },
   {
@@ -282,6 +394,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc",
+      "pet_parent"
+    ],
+    "why_recommended": "Dependable A16 tablet speed for reading, streaming, and travel, proven by 13k+ ratings at 4.6 stars.",
     "featured_score": 47.2
   },
   {
@@ -297,6 +417,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": true,
     "is_impulse_pick": false,
+    "price_tier": "splurge",
+    "vibes": [
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Bright rechargeable tactical beam built for gloveboxes, dog walks, and power outages.",
     "featured_score": 47.0
   },
   {
@@ -312,6 +438,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "wfh_desk",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Tucks under a desk or sofa so you can get daily steps in during calls or winter evenings.",
     "featured_score": 46.0
   },
   {
@@ -327,6 +459,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (43k+ reviews at 4.5 stars).",
     "featured_score": 45.0
   },
   {
@@ -342,6 +479,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "family_kids"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 130k+ reviews at 4.8 stars.",
     "featured_score": 44.9
   },
   {
@@ -357,6 +500,14 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc",
+      "pet_parent"
+    ],
+    "why_recommended": "Compact 100W GaN charging block that powers laptops and phones from one wall outlet.",
     "featured_score": 43.0
   },
   {
@@ -372,6 +523,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (109k+ reviews at 4.7 stars).",
     "featured_score": 42.5
   },
   {
@@ -387,6 +544,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (36k+ reviews at 4.7 stars).",
     "featured_score": 42.1
   },
   {
@@ -402,6 +565,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (58k+ reviews at 4.6 stars).",
     "featured_score": 41.0
   },
   {
@@ -417,6 +586,13 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "wfh_desk",
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Clear wireless audio for workouts, calls, and commutes without sacrificing comfort (4.4 stars).",
     "featured_score": 41.0
   },
   {
@@ -432,6 +608,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 56k+ ratings at 4.8 stars.",
     "featured_score": 40.7
   },
   {
@@ -447,6 +628,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "High-repeat personal care pick with 3.6k+ real buyer reviews at 4.4 stars.",
     "featured_score": 40.7
   },
   {
@@ -462,6 +648,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 25k+ ratings at 4.6 stars.",
     "featured_score": 40.4
   },
   {
@@ -477,6 +669,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness",
+      "pet_parent"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (3.7k+ reviews at 4.7 stars).",
     "featured_score": 39.9
   },
   {
@@ -492,6 +690,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.4 stars across 120k+ traveler reviews.",
     "featured_score": 39.9
   },
   {
@@ -507,6 +710,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter"
+    ],
+    "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (66k+ reviews at 4.8 stars).",
     "featured_score": 39.8
   },
   {
@@ -522,6 +732,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.8 stars across 6.6k+ traveler reviews.",
     "featured_score": 39.4
   },
   {
@@ -537,6 +752,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 14k+ ratings at 4.6 stars.",
     "featured_score": 39.3
   },
   {
@@ -552,6 +775,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Stackable foldable storage bins that turn messy closets and shelves tidy in minutes (5.5k+ reviews).",
     "featured_score": 39.0
   },
   {
@@ -567,6 +795,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (46k+ reviews at 4.7 stars).",
     "featured_score": 38.5
   },
   {
@@ -582,6 +816,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (47k+ reviews at 4.6 stars).",
     "featured_score": 38.0
   },
   {
@@ -597,6 +837,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 21k+ ratings at 4.6 stars.",
     "featured_score": 38.0
   },
   {
@@ -612,6 +860,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 7.1k+ ratings at 4.5 stars.",
     "featured_score": 38.0
   },
   {
@@ -627,6 +883,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Well-reviewed tech essential holding 4.7 stars across 202k+ ratings (top 9 in its category).",
     "featured_score": 38.0
   },
   {
@@ -642,6 +903,13 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "wfh_desk",
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Screen-free sleep and activity tracking in a slim everyday ring rated 4.8 stars.",
     "featured_score": 38.0
   },
   {
@@ -657,6 +925,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.4 stars across 796+ family reviews.",
     "featured_score": 37.8
   },
   {
@@ -672,6 +945,14 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.6 stars across 3.7k+ home cooks.",
     "featured_score": 37.6
   },
   {
@@ -687,6 +968,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids",
+      "pet_parent"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 67k+ reviews at 4.8 stars.",
     "featured_score": 37.6
   },
   {
@@ -702,6 +989,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.8 stars across 13k+ traveler reviews.",
     "featured_score": 37.3
   },
   {
@@ -717,6 +1009,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (41k+ reviews at 4.7 stars).",
     "featured_score": 37.2
   },
   {
@@ -732,6 +1030,13 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Replaces seven kitchen appliances for weeknight dinners, proven across 186k+ reviews at 4.7 stars.",
     "featured_score": 37.0
   },
   {
@@ -747,6 +1052,15 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 208k+ ratings at 4.7 stars.",
     "featured_score": 36.8
   },
   {
@@ -762,6 +1076,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 238k+ ratings at 4.8 stars.",
     "featured_score": 36.5
   },
   {
@@ -777,6 +1097,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 210k+ reviews at 4.8 stars.",
     "featured_score": 36.1
   },
   {
@@ -792,6 +1117,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "pet_parent"
+    ],
+    "why_recommended": "Pet-parent staple with 4.9 stars across 14k+ repeat buyers.",
     "featured_score": 35.9
   },
   {
@@ -807,6 +1138,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 154k+ ratings at 4.6 stars.",
     "featured_score": 35.8
   },
   {
@@ -822,6 +1161,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (14k+ reviews at 4.7 stars).",
     "featured_score": 35.4
   },
   {
@@ -837,6 +1181,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pantry-friendly pet staple that keeps picky eaters happy, rated 4.7 stars across 55k+ orders.",
     "featured_score": 34.9
   },
   {
@@ -852,6 +1201,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 28k+ reviews at 4.7 stars.",
     "featured_score": 34.7
   },
   {
@@ -867,6 +1221,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 86k+ ratings at 4.7 stars.",
     "featured_score": 34.1
   },
   {
@@ -882,6 +1241,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter"
+    ],
+    "why_recommended": "Weatherproof outdoor holiday lighting built to survive winter setups (2.3k+ buyer ratings).",
     "featured_score": 33.9
   },
   {
@@ -897,6 +1261,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 79k+ ratings at 4.8 stars.",
     "featured_score": 33.6
   },
   {
@@ -912,6 +1281,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Simple home air-quality upkeep in multipacks trusted by 163k+ homeowners (4.7 stars).",
     "featured_score": 33.6
   },
   {
@@ -927,6 +1301,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Dependable home upgrade with 4.5 stars across 47k+ verified reviews.",
     "featured_score": 33.5
   },
   {
@@ -942,6 +1321,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk"
+    ],
+    "why_recommended": "Clean desk staple holding 4.6 stars across 51k+ everyday users.",
     "featured_score": 33.2
   },
   {
@@ -957,6 +1342,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Folds flat for tailgates and porches while giving real rocking comfort (46k+ reviews at 4.8 stars).",
     "featured_score": 33.2
   },
   {
@@ -972,6 +1363,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 129k+ ratings at 4.8 stars.",
     "featured_score": 33.0
   },
   {
@@ -987,6 +1383,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Space-saving home strength staple with durable rubber coating (7.6k+ reviews at 4.6 stars).",
     "featured_score": 32.7
   },
   {
@@ -1002,6 +1403,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Well-reviewed tech essential holding 4.6 stars across 116k+ ratings (top 11 in its category).",
     "featured_score": 32.0
   },
   {
@@ -1017,6 +1423,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.6 stars across 306+ home cooks.",
     "featured_score": 32.0
   },
   {
@@ -1032,6 +1443,13 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Stick-on rechargeable motion lighting that brightens dark pantries and closets in two minutes (51k+ reviews).",
     "featured_score": 31.6
   },
   {
@@ -1047,6 +1465,14 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.5 stars across 3.9k+ home cooks.",
     "featured_score": 31.5
   },
   {
@@ -1062,6 +1488,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pet-parent staple with 4.7 stars across 29k+ repeat buyers.",
     "featured_score": 31.3
   },
   {
@@ -1077,6 +1508,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pantry-friendly pet staple that keeps picky eaters happy, rated 4.6 stars across 16k+ orders.",
     "featured_score": 31.3
   },
   {
@@ -1092,6 +1528,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.6 stars across 14k+ home cooks.",
     "featured_score": 31.0
   },
   {
@@ -1107,6 +1548,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Top-rated personal care pick with 4.5 stars across 350+ buyers.",
     "featured_score": 31.0
   },
   {
@@ -1122,6 +1568,12 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter",
+      "family_kids"
+    ],
+    "why_recommended": "Screen-free hands-on building gift kids keep coming back to, rated 4.8 stars.",
     "featured_score": 30.4
   },
   {
@@ -1137,6 +1589,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Reliable home maintenance pick rated 4.6 stars across 880+ reviews.",
     "featured_score": 30.0
   },
   {
@@ -1152,6 +1609,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter"
+    ],
+    "why_recommended": "Weatherproof outdoor holiday lighting built to survive winter setups (10k+ buyer ratings).",
     "featured_score": 29.6
   },
   {
@@ -1167,6 +1629,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness",
+      "pet_parent"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (7.7k+ reviews at 4.4 stars).",
     "featured_score": 29.5
   },
   {
@@ -1182,6 +1650,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Simple mechanical kitchen upgrade that saves prep time and cleans up quickly (15k+ reviews).",
     "featured_score": 29.4
   },
   {
@@ -1197,6 +1671,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids",
+      "pet_parent"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.4 stars across 11k+ family reviews.",
     "featured_score": 29.4
   },
   {
@@ -1212,6 +1692,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "wfh_desk",
+      "cozy_winter"
+    ],
+    "why_recommended": "Weatherproof outdoor holiday lighting built to survive winter setups (1.5k+ buyer ratings).",
     "featured_score": 29.0
   },
   {
@@ -1227,6 +1713,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Space-saving home strength staple with durable rubber coating (14k+ reviews at 4.7 stars).",
     "featured_score": 28.4
   },
   {
@@ -1242,6 +1733,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "pet_parent"
+    ],
+    "why_recommended": "High-repeat personal care pick with 6.9k+ real buyer reviews at 4.5 stars.",
     "featured_score": 28.2
   },
   {
@@ -1257,6 +1755,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-approved essential rated 4.7 stars across 46k+ family reviews.",
     "featured_score": 28.1
   },
   {
@@ -1272,6 +1775,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Gift-ready play pick holding 4.7 stars across 7.5k+ family reviews.",
     "featured_score": 27.4
   },
   {
@@ -1287,6 +1795,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (35k+ reviews at 4.8 stars).",
     "featured_score": 27.3
   },
   {
@@ -1302,6 +1816,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.8 stars across 14k+ traveler reviews.",
     "featured_score": 27.1
   },
   {
@@ -1317,6 +1836,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Locks out freezer burn for bulk meat and meal prep with a built-in cutter and bag storage.",
     "featured_score": 27.0
   },
   {
@@ -1332,6 +1856,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Well-reviewed tech essential holding 4.7 stars across 20k+ ratings (top 17 in its category).",
     "featured_score": 26.8
   },
   {
@@ -1347,6 +1876,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter"
+    ],
+    "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (30k+ reviews at 4.6 stars).",
     "featured_score": 26.3
   },
   {
@@ -1362,6 +1897,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (2.7k+ reviews at 4.6 stars).",
     "featured_score": 26.2
   },
   {
@@ -1377,6 +1917,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pantry-friendly pet staple that keeps picky eaters happy, rated 4.5 stars across 23k+ orders.",
     "featured_score": 26.2
   },
   {
@@ -1392,6 +1937,14 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "travel_edc",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Compact 100W GaN charging block that powers laptops and phones from one wall outlet.",
     "featured_score": 26.1
   },
   {
@@ -1407,6 +1960,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Durable active gear trusted by 227+ buyers at 4.8 stars.",
     "featured_score": 26.0
   },
   {
@@ -1422,6 +1980,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Clear wireless audio for workouts, calls, and commutes without sacrificing comfort (4.6 stars).",
     "featured_score": 26.0
   },
   {
@@ -1437,6 +2000,16 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 22k+ ratings at 4.7 stars.",
     "featured_score": 25.1
   },
   {
@@ -1452,6 +2025,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 1.4k+ ratings at 4.8 stars.",
     "featured_score": 25.0
   },
   {
@@ -1467,6 +2048,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "cozy_winter",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Lightweight cold-weather layering with nine heated zones for errands, sidelines, and outdoor work.",
     "featured_score": 24.4
   },
   {
@@ -1482,6 +2069,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 7.4k+ ratings at 4.5 stars.",
     "featured_score": 24.0
   },
   {
@@ -1497,6 +2089,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness",
+      "pet_parent"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (3.2k+ reviews at 4.5 stars).",
     "featured_score": 23.9
   },
   {
@@ -1512,6 +2110,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 97k+ reviews at 4.7 stars.",
     "featured_score": 23.9
   },
   {
@@ -1527,6 +2130,14 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 10k+ ratings at 4.7 stars.",
     "featured_score": 23.6
   },
   {
@@ -1542,6 +2153,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.5 stars across 107k+ traveler reviews.",
     "featured_score": 23.6
   },
   {
@@ -1557,6 +2173,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (46k+ reviews at 4.7 stars).",
     "featured_score": 23.4
   },
   {
@@ -1572,6 +2194,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Top-rated personal care pick with 4.6 stars across 53k+ buyers.",
     "featured_score": 23.0
   },
   {
@@ -1587,6 +2214,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Top-rated personal care pick with 4.7 stars across 53k+ buyers.",
     "featured_score": 22.7
   },
   {
@@ -1602,6 +2234,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pantry-friendly pet staple that keeps picky eaters happy, rated 4.7 stars across 24k+ orders.",
     "featured_score": 22.7
   },
   {
@@ -1617,6 +2254,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pantry-friendly pet staple that keeps picky eaters happy, rated 4.7 stars across 50k+ orders.",
     "featured_score": 22.3
   },
   {
@@ -1632,6 +2274,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 246k+ ratings at 4.7 stars.",
     "featured_score": 22.2
   },
   {
@@ -1647,6 +2294,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk"
+    ],
+    "why_recommended": "Clear wireless audio for workouts, calls, and commutes without sacrificing comfort (4.5 stars).",
     "featured_score": 22.2
   },
   {
@@ -1662,6 +2314,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pet-parent staple with 4.8 stars across 75k+ repeat buyers.",
     "featured_score": 22.0
   },
   {
@@ -1677,6 +2334,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter"
+    ],
+    "why_recommended": "Quiet winter comfort pick rated 4.6 stars across 22k+ home reviews.",
     "featured_score": 21.5
   },
   {
@@ -1692,6 +2356,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "family_kids"
+    ],
+    "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (34k+ reviews at 4.6 stars).",
     "featured_score": 21.3
   },
   {
@@ -1707,6 +2378,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "wfh_desk",
+      "family_kids"
+    ],
+    "why_recommended": "Parent-approved essential rated 4.5 stars across 19k+ family reviews.",
     "featured_score": 21.1
   },
   {
@@ -1722,6 +2399,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "family_kids"
+    ],
+    "why_recommended": "Screen-free hands-on building gift kids keep coming back to, rated 4.8 stars.",
     "featured_score": 20.4
   },
   {
@@ -1737,6 +2420,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 146k+ ratings at 4.8 stars.",
     "featured_score": 20.3
   },
   {
@@ -1752,6 +2440,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Simple mechanical kitchen upgrade that saves prep time and cleans up quickly (33k+ reviews).",
     "featured_score": 20.1
   },
   {
@@ -1767,6 +2460,11 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Screen-free hands-on building gift kids keep coming back to, rated 4.9 stars.",
     "featured_score": 19.9
   },
   {
@@ -1782,6 +2480,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 1.2k+ reviews at 4.5 stars.",
     "featured_score": 19.5
   },
   {
@@ -1797,6 +2500,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "pet_parent"
+    ],
+    "why_recommended": "Pantry-friendly pet staple that keeps picky eaters happy, rated 4.7 stars across 21k+ orders.",
     "featured_score": 19.4
   },
   {
@@ -1812,6 +2520,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids",
+      "pet_parent"
+    ],
+    "why_recommended": "Parent-approved essential rated 4.7 stars across 25k+ family reviews.",
     "featured_score": 19.3
   },
   {
@@ -1827,6 +2541,13 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "pet_parent"
+    ],
+    "why_recommended": "Fast spot cleaning for rugs, couches, and car seats without hauling out a full-size machine.",
     "featured_score": 18.4
   },
   {
@@ -1842,6 +2563,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (34k+ reviews at 4.6 stars).",
     "featured_score": 18.2
   },
   {
@@ -1857,6 +2584,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": false,
+    "price_tier": "mid",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Simple home air-quality upkeep in multipacks trusted by 3.7k+ homeowners (4.6 stars).",
     "featured_score": 17.8
   },
   {
@@ -1872,6 +2604,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "family_kids"
+    ],
+    "why_recommended": "Parent-trusted daily baby essential with 28k+ reviews at 4.8 stars.",
     "featured_score": 17.7
   },
   {
@@ -1887,6 +2624,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Locks out freezer burn for bulk meat and meal prep with a built-in cutter and bag storage.",
     "featured_score": 17.3
   },
   {
@@ -1902,6 +2644,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc"
+    ],
+    "why_recommended": "Road-ready gear rated 4.6 stars across 67k+ traveler reviews.",
     "featured_score": 16.8
   },
   {
@@ -1917,6 +2665,13 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "family_kids"
+    ],
+    "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (22k+ reviews at 4.5 stars).",
     "featured_score": 16.8
   },
   {
@@ -1932,6 +2687,16 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 184k+ ratings at 4.8 stars.",
     "featured_score": 16.5
   },
   {
@@ -1947,6 +2712,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (17k+ reviews at 4.7 stars).",
     "featured_score": 16.3
   },
   {
@@ -1962,6 +2733,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter"
+    ],
+    "why_recommended": "Clean daily calm and sleep supplement backed by 54k+ verified buyer reviews at 4.7 stars.",
     "featured_score": 16.1
   },
   {
@@ -1977,6 +2754,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "cozy_winter"
+    ],
+    "why_recommended": "Reliable home maintenance pick rated 4.6 stars across 1.4k+ reviews.",
     "featured_score": 16.0
   },
   {
@@ -1992,6 +2774,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "pet_parent"
+    ],
+    "why_recommended": "Simple home air-quality upkeep in multipacks trusted by 59k+ homeowners (4.8 stars).",
     "featured_score": 15.9
   },
   {
@@ -2007,6 +2795,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (65k+ reviews at 4.6 stars).",
     "featured_score": 15.2
   },
   {
@@ -2022,6 +2816,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (52k+ reviews at 4.7 stars).",
     "featured_score": 14.6
   },
   {
@@ -2037,6 +2837,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Clear 2K home check-ins and motion alerts with quick setup (4.6 stars from 4.7k+ buyers).",
     "featured_score": 14.5
   },
   {
@@ -2052,6 +2857,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Practical kitchen favorite rated 4.6 stars across 29k+ home cooks.",
     "featured_score": 14.2
   },
   {
@@ -2067,6 +2878,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness",
+      "family_kids"
+    ],
+    "why_recommended": "Outdoor staple holding 4.5 stars across 1.6k+ homeowner reviews.",
     "featured_score": 14.0
   },
   {
@@ -2082,6 +2899,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Targeted home pest control that works reliably without guesswork (66k+ reviews at 4.6 stars).",
     "featured_score": 13.6
   },
   {
@@ -2097,6 +2920,15 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "wfh_desk",
+      "cozy_winter",
+      "travel_edc",
+      "kitchen_coffee"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 22k+ ratings at 4.7 stars.",
     "featured_score": 13.6
   },
   {
@@ -2112,6 +2944,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Top-rated personal care pick with 4.6 stars across 410+ buyers.",
     "featured_score": 13.6
   },
   {
@@ -2127,6 +2964,11 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "Practical household restock worth grabbing in bulk, backed by 159k+ ratings at 4.8 stars.",
     "featured_score": 13.5
   },
   {
@@ -2142,6 +2984,11 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything"
+    ],
+    "why_recommended": "High-repeat personal care pick with 107k+ real buyer reviews at 4.6 stars.",
     "featured_score": 13.0
   },
   {
@@ -2157,6 +3004,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "outdoors_fitness",
+      "family_kids"
+    ],
+    "why_recommended": "Kid-tested favorite with 4.6 stars across 249+ parent and gift-giver reviews.",
     "featured_score": 13.0
   },
   {
@@ -2172,6 +3025,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "family_kids"
+    ],
+    "why_recommended": "Kid-tested favorite with 4.8 stars across 17k+ parent and gift-giver reviews.",
     "featured_score": 11.8
   },
   {
@@ -2187,6 +3046,14 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "cozy_winter",
+      "family_kids",
+      "pet_parent"
+    ],
+    "why_recommended": "Low-effort bedroom upgrade that holds up wash after wash (27k+ reviews at 4.7 stars).",
     "featured_score": 11.5
   },
   {
@@ -2202,6 +3069,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Durable active gear trusted by 85k+ buyers at 4.8 stars.",
     "featured_score": 11.1
   },
   {
@@ -2217,6 +3090,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "pet_parent"
+    ],
+    "why_recommended": "Simple home air-quality upkeep in multipacks trusted by 55k+ homeowners (4.7 stars).",
     "featured_score": 11.0
   },
   {
@@ -2232,6 +3111,14 @@
     "is_holiday_pick": true,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "dont_need_anything",
+      "travel_edc",
+      "kitchen_coffee",
+      "outdoors_fitness"
+    ],
+    "why_recommended": "Leak-friendly daily hydration people carry everywhere, backed by 14k+ ratings at 4.6 stars.",
     "featured_score": 10.4
   },
   {
@@ -2247,6 +3134,12 @@
     "is_holiday_pick": false,
     "is_high_ticket": false,
     "is_impulse_pick": true,
+    "price_tier": "everyday",
+    "vibes": [
+      "wfh_desk",
+      "family_kids"
+    ],
+    "why_recommended": "Kid-tested favorite with 4.4 stars across 2.8k+ parent and gift-giver reviews.",
     "featured_score": 9.8
   }
 ]
