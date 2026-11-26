@@ -45,6 +45,9 @@ const state = {
   saved: new Set(),
   sharedAsins: [],
   sharedMode: false,
+  initialFilter: null,
+  initialVibe: null,
+  initialItem: null,
   modalAsin: null,
   lastFocused: null,
 };
@@ -100,6 +103,7 @@ const els = {
   modalCta: document.getElementById("modal-cta"),
   modalSave: document.getElementById("modal-save"),
   modalAnother: document.getElementById("modal-another"),
+  modalCopyLink: document.getElementById("modal-copy-link"),
   modalSimilar: document.getElementById("modal-similar"),
 };
 
@@ -122,11 +126,27 @@ function persistSavedAsins() {
   }
 }
 
-function readSharedParams() {
+function readUrlParams() {
   const params = new URLSearchParams(window.location.search);
-  const raw = params.get("saved");
-  if (!raw) return [];
-  return [...new Set(raw.split(",").map((s) => s.trim().toUpperCase()).filter(Boolean))];
+  const rawSaved = params.get("saved") || "";
+  const sharedAsins = [...new Set(rawSaved.split(",").map((s) => s.trim().toUpperCase()).filter(Boolean))];
+  const rawVibe = (params.get("vibe") || "").trim();
+  const initialVibe = VIBE_DEFS.some((v) => v.id === rawVibe) ? rawVibe : null;
+  const rawFilter = (params.get("filter") || "").trim();
+  const allowedFilters = new Set(["holiday", "high_ticket", "impulse", "all", "saved"]);
+  let initialFilter = null;
+  if (initialVibe) {
+    initialFilter = `vibe:${initialVibe}`;
+  } else if (allowedFilters.has(rawFilter)) {
+    initialFilter = rawFilter;
+  }
+  const rawItem = (params.get("item") || "").trim().toUpperCase();
+  return {
+    sharedAsins,
+    initialVibe,
+    initialFilter,
+    initialItem: rawItem || null,
+  };
 }
 
 function formatReviews(n) {
@@ -405,6 +425,10 @@ function renderModal(item) {
   els.modalSave.textContent = isSaved ? "Saved" : "Save";
   els.modalSave.classList.toggle("is-saved", isSaved);
   els.modalSave.setAttribute("aria-pressed", String(isSaved));
+  if (els.modalCopyLink) {
+    clearTimeout(Number(els.modalCopyLink.dataset.copyTimer || 0));
+    els.modalCopyLink.textContent = "Copy link";
+  }
 
   const similar = state.products
     .filter((p) => p.asin !== item.asin && (p.category === item.category || p.vibes.some((v) => item.vibes.includes(v))))
@@ -489,21 +513,35 @@ function resetFilters() {
   applyFilter("all", false);
 }
 
-async function copyShareLink() {
+async function copyUrlWithFeedback(btn, url, copiedLabel, promptMessage) {
+  if (!btn) return;
+  const defaultLabel = btn.dataset.defaultLabel || btn.textContent;
+  btn.dataset.defaultLabel = defaultLabel;
+  try {
+    await navigator.clipboard.writeText(url);
+    btn.textContent = copiedLabel;
+  } catch {
+    window.prompt(promptMessage, url);
+    btn.textContent = "Link ready";
+  }
+  clearTimeout(Number(btn.dataset.copyTimer || 0));
+  const timer = setTimeout(() => {
+    btn.textContent = defaultLabel;
+  }, 2000);
+  btn.dataset.copyTimer = String(timer);
+}
+
+function copyShareLink() {
   const asins = [...state.saved];
   if (!asins.length) return;
   const url = `${window.location.origin}${window.location.pathname}?saved=${encodeURIComponent(asins.join(","))}`;
-  const prev = els.copyShareBtn.textContent;
-  try {
-    await navigator.clipboard.writeText(url);
-    els.copyShareBtn.textContent = "Link copied";
-  } catch {
-    window.prompt("Copy your shareable gift list link:", url);
-    els.copyShareBtn.textContent = "Link ready";
-  }
-  setTimeout(() => {
-    els.copyShareBtn.textContent = prev;
-  }, 2400);
+  copyUrlWithFeedback(els.copyShareBtn, url, "Link copied", "Copy your shareable gift list link:");
+}
+
+function copyModalItemLink() {
+  if (!state.modalAsin) return;
+  const url = `${window.location.origin}${window.location.pathname}?item=${encodeURIComponent(state.modalAsin)}`;
+  copyUrlWithFeedback(els.modalCopyLink, url, "Copied", "Copy this product link:");
 }
 
 async function loadCatalog() {
@@ -523,6 +561,11 @@ async function loadCatalog() {
     if (state.sharedAsins.length > 0) {
       state.sharedMode = true;
       state.filter = "shared";
+    } else if (state.initialFilter) {
+      state.filter = state.initialFilter;
+      if (state.initialVibe) {
+        state.finderVibe = state.initialVibe;
+      }
     }
 
     updateSavedNav();
@@ -530,6 +573,13 @@ async function loadCatalog() {
     renderFinder();
     renderPills();
     renderProducts();
+
+    const matchedItem = state.initialItem ? state.products.find((p) => p.asin === state.initialItem) : null;
+    if (matchedItem) {
+      openModal(matchedItem.asin);
+    } else if (!state.sharedMode && state.initialFilter) {
+      document.getElementById("catalog")?.scrollIntoView({ behavior: "auto" });
+    }
   } catch {
     els.grid.innerHTML = "";
     els.resultCount.textContent = "Catalog unavailable";
@@ -661,6 +711,7 @@ function bindEvents() {
   els.modalClose.addEventListener("click", closeModal);
   els.modalSave.addEventListener("click", () => toggleSave(els.modalSave.dataset.asin));
   els.modalAnother.addEventListener("click", openSurprisePick);
+  els.modalCopyLink?.addEventListener("click", copyModalItemLink);
   els.modalSimilar.addEventListener("click", (ev) => {
     const btn = ev.target.closest("button[data-open-asin]");
     if (btn) openModal(btn.dataset.openAsin);
@@ -674,6 +725,10 @@ function bindEvents() {
 }
 
 state.saved = loadSavedAsins();
-state.sharedAsins = readSharedParams();
+const urlParams = readUrlParams();
+state.sharedAsins = urlParams.sharedAsins;
+state.initialVibe = urlParams.initialVibe;
+state.initialFilter = urlParams.initialFilter;
+state.initialItem = urlParams.initialItem;
 bindEvents();
 loadCatalog();
